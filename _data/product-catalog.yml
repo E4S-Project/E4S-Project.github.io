@@ -674,8 +674,8 @@
     {
       "name": "README.md",
       "url": "https://github.com/LLNL/STAT/blob/HEAD/README.md",
-      "timestamp": "2018-10-22 22:46:09",
-      "content": "<h1>STAT: the Stack Trace Analysis Tool</h1>\n<h3>OVERVIEW</h3>\n<p>The Stack Trace Analysis Tool (STAT) is a highly scalable, lightweight tool that gathers and merges stack traces from all of the processes of a parallel application to form call graph prefix trees.  STAT generates two prefix trees termed 2D-trace-space and 3D-trace-space-time.  The 2D-trace-space prefix tree is a merge of a single stack trace from each task in the parallel application.  The 3D-trace-space-time prefix tree is a merge of several stack traces from each task gathered over time.  The latter provides insight into whether tasks are making progress or are in a hang state (livelock, deadlock, infiite loop, etc.).  The call graph prefix trees also identify processes equivalence classes, processes exhibitin similar behavior with respect to their call paths.  A representative task from each equivalence class can then be fed into a full-featured debugger for root cause analysis at a manageable scale.</p>"
+      "timestamp": "2026-11-30 00:15:17",
+      "content": "<h1>STAT: Stack Trace Analysis Tool</h1>\n<p><a href=\"https://software.llnl.gov/STAT/\">Read the STAT User Guide</a></p>\n<h3>OVERVIEW</h3>\n<p>The Stack Trace Analysis Tool (STAT) is a highly scalable, lightweight tool that gathers and merges stack traces from all of the processes of a parallel application to form call graph prefix trees.</p>\n<p>STAT generates two prefix trees termed 2D-trace-space and 3D-trace-space-time. The 2D-trace-space prefix tree is a merge of a single stack trace from each task in the parallel application. The 3D-trace-space-time prefix tree is a merge of several stack traces from each task gathered over time. The latter provides insight into whether tasks are making progress or are in a hang state (livelock, deadlock, infiite loop, etc.). The call graph prefix trees also identify processes equivalence classes, processes exhibitin similar behavior with respect to their call paths. A representative task from each equivalence class can then be fed into a full-featured debugger for root cause analysis at a manageable scale.</p>"
     },
     {
       "name": "LICENSE",
@@ -730,7 +730,7 @@
       ]
     }
   ],
-  "last_updated": "2022-09-16 18:12:55"
+  "last_updated": "2026-11-30 00:15:17"
 },
 {
   "name": "ARCHER",
