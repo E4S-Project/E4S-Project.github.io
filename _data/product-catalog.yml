@@ -12223,7 +12223,7 @@
     {
       "name": "README.md",
       "url": "https://github.com/HDFGroup/hdf5/blob/HEAD/README.md",
-      "timestamp": "2026-10-26 17:18:23",
+      "timestamp": "2026-11-30 16:12:00",
       "content": "<p>&lt;div align=&quot;center&quot;&gt;</p>\n<p>&lt;/div&gt;</p>\n<hr />\n<h2>What is HDF5?</h2>\n<p>This repository contains a high-performance library&#x27;s source code and a file format\nspecification that implements the HDF5® data model. The model has been adopted across\nmany industries, and this implementation has become a de facto data management standard\nin science, engineering, and research communities worldwide.</p>\n<p>The HDF Group is the developer, maintainer, and steward of HDF5 software. Find more</p>"
     },
     {
@@ -12235,7 +12235,7 @@
     {
       "name": "release_docs/CHANGELOG.md",
       "url": "https://github.com/HDFGroup/hdf5/blob/HEAD/release_docs/CHANGELOG.md",
-      "timestamp": "2026-11-24 05:06:24",
+      "timestamp": "2026-11-30 21:37:21",
       "content": "<p>v2.4.0 --- November X , 2026</p>\n<h1>🔺 HDF5 Changelog</h1>\n<p>All notable changes to this project will be documented in this file. This document describes the differences between this release and the previous\nHDF5 release, platforms tested, and known problems in this release.</p>\n<p>For releases prior to version 2.0.0, please see the release.txt file and for more details check the HISTORY*.txt files in the HDF5 source.</p>"
     }
   ],
@@ -14311,7 +14311,7 @@
       ]
     }
   ],
-  "last_updated": "2026-11-24 05:06:24"
+  "last_updated": "2026-11-30 21:37:21"
 },
 {
   "name": "HPCTOOLKIT",
@@ -21087,7 +21087,7 @@
     {
       "name": "CHANGELOG",
       "url": "https://github.com/mfem/mfem/blob/HEAD/CHANGELOG",
-      "timestamp": "2026-11-28 20:48:45",
+      "timestamp": "2026-11-30 17:08:51",
       "content": "                    Finite Element Discretization Library\n                                   __\n                       _ __ ___   / _|  ___  _ __ ___\n                      | &#x27;_ ` _ \\ | |_  / _ \\| &#x27;_ ` _ \\\n                      | | | | | ||  _||  __/| | | | | |\n\n                               https://mfem.org\n\nVersion 4.10.1 (development)\n============================\n\nGPU computing\n-------------"
     },
     {
@@ -21712,7 +21712,7 @@
       ]
     }
   ],
-  "last_updated": "2026-11-28 20:48:45"
+  "last_updated": "2026-11-30 17:08:51"
 },
 {
   "name": "MPICH",
@@ -23293,8 +23293,8 @@
     {
       "name": "README.md",
       "url": "https://github.com/icl-utk-edu/papi/blob/HEAD/README.md",
-      "timestamp": "2026-09-11 18:33:42",
-      "content": "<p><strong><a href=\"https://icl.utk.edu/exa-papi/\">PAPI: The Performance Application Programming Interface</a></strong></p>\n<p><strong><a href=\"http://www.icl.utk.edu/\">Innovative Computing Laboratory (ICL)</a></strong></p>\n<p><strong><a href=\"https://github.com/icl-utk-edu/papi/wiki/\">PAPI Wiki - Documentation</a></strong></p>\n<p><strong>University of Tennessee, Knoxville (UTK)</strong></p>\n<hr />\n<p>[TOC]</p>\n<hr />\n<h1>About</h1>\n<p>The Performance Application Programming Interface (PAPI) provides tool\ndesigners and application engineers with a consistent interface and methodology</p>"
+      "timestamp": "2026-11-30 16:57:36",
+      "content": "<p><strong><a href=\"https://icl.utk.edu/exa-papi/\">PAPI: The Performance Application Programming Interface</a></strong></p>\n<p><strong><a href=\"http://www.icl.utk.edu/\">Innovative Computing Laboratory (ICL)</a></strong></p>\n<p><strong><a href=\"https://github.com/icl-utk-edu/papi/wiki/\">PAPI Wiki - Documentation</a></strong></p>\n<p><strong>University of Tennessee, Knoxville (UTK)</strong></p>\n<h1>Table of Contents</h1>\n<ul>\n<li><a href=\"#About\">About</a></li>\n<li><a href=\"#preferred-citation\">Preferred Citation</a></li>\n<li><a href=\"#getting-help\">Getting Help</a></li>\n<li><a href=\"#resources\">Resources</a></li>\n</ul>"
     },
     {
       "name": "RELEASENOTES.txt",
@@ -24071,7 +24071,7 @@
       ]
     }
   ],
-  "last_updated": "2026-09-11 18:33:42"
+  "last_updated": "2026-11-30 16:57:36"
 },
 {
   "name": "PAPYRUS",
@@ -30122,7 +30122,7 @@
     {
       "name": "COPYRIGHT",
       "url": "https://github.com/spack/spack/blob/HEAD/COPYRIGHT",
-      "timestamp": "2025-07-16 12:33:38",
+      "timestamp": "2026-11-30 15:29:15",
       "content": "Intellectual Property Notice\n------------------------------\n\nSpack is licensed under the Apache License, Version 2.0 (LICENSE-APACHE\nor http://www.apache.org/licenses/LICENSE-2.0) or the MIT license,\n(LICENSE-MIT or http://opensource.org/licenses/MIT), at your option.\n\nCopyrights and patents in the Spack project are retained by contributors.\nNo copyright assignment is required to contribute to Spack."
     },
     {
@@ -30133,7 +30133,7 @@
     }
   ],
   "deployment": [],
-  "last_updated": "2026-06-21 21:27:53"
+  "last_updated": "2026-11-30 15:29:15"
 },
 {
   "name": "BUTTERFLYPACK",
@@ -42424,8 +42424,8 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/LLNL/conduit/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-11-19 04:15:22",
-      "content": "<h1>Conduit Changelog</h1>\n<p>Notable changes to Conduit are documented in this file.</p>\n<p>The format is based on <a href=\"https://keepachangelog.com/en/1.0.0/\">Keep a Changelog</a>,\nand this project aspires to adhere to <a href=\"https://semver.org/spec/v2.0.0.html\">Semantic Versioning</a>.</p>\n<h2>Unreleased</h2>\n<h3>Added</h3>\n<h4>General</h4>\n<h4>Conduit</h4>\n<h4>Blueprint</h4>\n<h4>Relay</h4>\n<h3>Changed</h3>\n<h4>General</h4>\n<ul>\n<li>Fixed CMake python build pip invocations to use <code>-v</code> instead of incorrect form <code>-V</code>, which as of pip 26.3 causes pip to fail</li>\n</ul>"
+      "timestamp": "2026-12-01 02:03:01",
+      "content": "<h1>Conduit Changelog</h1>\n<p>Notable changes to Conduit are documented in this file.</p>\n<p>The format is based on <a href=\"https://keepachangelog.com/en/1.0.0/\">Keep a Changelog</a>,\nand this project aspires to adhere to <a href=\"https://semver.org/spec/v2.0.0.html\">Semantic Versioning</a>.</p>\n<h2>Unreleased</h2>\n<h3>Added</h3>\n<h4>General</h4>\n<h4>Conduit</h4>\n<ul>\n<li>Added <code>CONDUIT_INDEX_KIND</code> to the Fortran <code>conduit</code> module, the integer kind of <code>conduit_index_t</code>.</li>\n</ul>"
     },
     {
       "name": "LICENSE",
@@ -43232,7 +43232,7 @@
       ]
     }
   ],
-  "last_updated": "2026-11-19 04:15:22"
+  "last_updated": "2026-12-01 02:03:01"
 },
 {
   "name": "QUO",
@@ -55861,7 +55861,7 @@
     {
       "name": "README.md",
       "url": "https://github.com/plumed/plumed2/blob/HEAD/README.md",
-      "timestamp": "2026-11-27 12:17:27",
+      "timestamp": "2026-11-27 18:41:07",
       "content": "<h2>Branches and releases</h2>\n<p>Several branches and tags are stored on the git repository.</p>\n<p>Branches named <code>v2.X</code> correspond to release branches.</p>\n<p>Master branch may contain non tested features and is not expected to be used by non-developers.\nIt typically contains features that will be available on the next release.</p>\n<p>Tags named <code>v2.XbY</code> correspond to beta releases, use it with care.\nTags named <code>v2.X.Y</code> correspond to official releases, use the latest available.</p>"
     },
     {
@@ -56127,7 +56127,7 @@
       ]
     }
   ],
-  "last_updated": "2026-11-27 12:17:27"
+  "last_updated": "2026-11-27 18:41:07"
 },
 {
   "name": "METALL",
@@ -57116,12 +57116,12 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/google/jax/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-11-24 01:24:15",
+      "timestamp": "2026-12-01 01:53:07",
       "content": "<h1>Change log</h1>\n<p>Best viewed <a href=\"https://docs.jax.dev/en/latest/changelog.html\">here</a>.\nFor the changes specific to the experimental Pallas APIs,\nsee {ref}<code>pallas-changelog</code>.</p>\n<p>JAX follows Effort-based versioning; for a discussion of this and JAX&#x27;s API\ncompatibility policy, refer to {ref}<code>api-compatibility</code>. For the Python and\nNumPy version support policy, refer to {ref}<code>version-support-policy</code>.</p>\n<h2>Unreleased</h2>"
     }
   ],
   "deployment": [],
-  "last_updated": "2026-11-24 01:24:15"
+  "last_updated": "2026-12-01 01:53:07"
 },
 {
   "name": "PANDAS",
@@ -57220,8 +57220,8 @@
     {
       "name": "README.rst",
       "url": "https://github.com/scikit-learn/scikit-learn/blob/HEAD/README.rst",
-      "timestamp": "2026-09-17 04:13:15",
-      "content": ".. -*- mode: rst -*-\n\n|GitHubActions| |Codecov| |CircleCI| |Nightly wheels| |Ruff| |PythonVersion| |PyPI| |DOI| |Benchmark|\n\n.. |PythonMinVersion| replace:: 3.12\n.. |NumPyMinVersion| replace:: 1.26.0\n.. |SciPyMinVersion| replace:: 1.11.4\n.. |JoblibMinVersion| replace:: 1.4.0\n.. |NarwhalsMinVersion| replace:: 2.0.1\n.. |ThreadpoolctlMinVersion| replace:: 3.5.0\n.. |MatplotlibMinVersion| replace:: 3.8.0"
+      "timestamp": "2026-11-30 14:52:20",
+      "content": ".. -*- mode: rst -*-\n\n|GitHubActions| |Codecov| |CircleCI| |Nightly wheels| |Ruff| |PythonVersion| |PyPI| |DOI| |Benchmark|\n\n.. |PythonMinVersion| replace:: 3.12\n.. |NumPyMinVersion| replace:: 1.26.3\n.. |SciPyMinVersion| replace:: 1.12.0\n.. |JoblibMinVersion| replace:: 1.4.0\n.. |NarwhalsMinVersion| replace:: 2.0.1\n.. |ThreadpoolctlMinVersion| replace:: 3.5.0\n.. |MatplotlibMinVersion| replace:: 3.8.0"
     },
     {
       "name": "COPYING",
@@ -57231,7 +57231,7 @@
     }
   ],
   "deployment": [],
-  "last_updated": "2026-09-17 04:13:15"
+  "last_updated": "2026-11-30 14:52:20"
 },
 {
   "name": "OPENCV",
@@ -57353,8 +57353,8 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/openai/openai-python/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-11-26 07:03:20",
-      "content": "<h1>Changelog</h1>\n<h2><a href=\"https://github.com/openai/openai-python/compare/v3.59.0...v3.60.0\">3.60.0</a> (2026-11-26)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>api:</strong> add spend alerts and response compaction fields (<a href=\"https://github.com/openai/openai-python/issues/4335\">#4335</a>) (<a href=\"https://github.com/openai/openai-python/commit/4713afd081c42aa5f335d488393c6b404564d383\">4713afd</a>)</li>\n<li><strong>api:</strong> support updating session vaults (<a href=\"https://github.com/openai/openai-python/issues/4334\">#4334</a>) (<a href=\"https://github.com/openai/openai-python/commit/c386f19a90b3bf5651df34b8901f356c12d4088b\">c386f19</a>)</li>\n</ul>"
+      "timestamp": "2026-11-30 21:15:11",
+      "content": "<h1>Changelog</h1>\n<h2><a href=\"https://github.com/openai/openai-python/compare/v3.60.0...v3.61.0\">3.61.0</a> (2026-11-30)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>api:</strong> deprecate Evals and saved prompt references (<a href=\"https://github.com/openai/openai-python/issues/4351\">#4351</a>) (<a href=\"https://github.com/openai/openai-python/commit/d46cf5be1ca1e71d5bfb1c4828dec9ff93c45dd5\">d46cf5b</a>)</li>\n</ul>\n<h3>Bug Fixes</h3>\n<ul>\n<li>honor module base URL changes for WebSocket connections (<a href=\"https://github.com/openai/openai-python/issues/4319\">#4319</a>) (<a href=\"https://github.com/openai/openai-python/commit/3146a6d3e1b9fbc5c18cf3b4f0244b3b86ae45fa\">3146a6d</a>)</li>\n</ul>"
     },
     {
       "name": "LICENSE",
@@ -57364,7 +57364,7 @@
     }
   ],
   "deployment": [],
-  "last_updated": "2026-11-26 07:03:20"
+  "last_updated": "2026-11-30 21:15:11"
 },
 {
   "name": "DEEPHYPER",
