@@ -20,19 +20,18 @@ sidebar:
 
 ### Events
 
-| Date | Event | Location |
-|------|--------|-----------|
-| November 15, 2026, 8:30 am - 5:00 pm CST | [Using Containers to Accelerate HPC](https://sc26.conference-program.com/presentation/?id=tut164&sess=sess181) | SC26, Chicago, IL |
-| November 16, 2026, 8:30 am - 5:00 pm CST | [Understanding Communication Performance in Large-Scale Codes: A Practical Guide](https://sc26.conference-program.com/presentation/?id=tut138&sess=sess176) (tutorial) | SC26, Chicago, IL (Room W183c) |
-| November 16, 2026, 9:00 am - 9:20 am CST | [E4S: An HPC-AI Software Ecosystem for Science](https://sc26.conference-program.com/presentation/?id=ws_scc102&sess=sess138) (workshop talk) | SC26, Chicago, IL (Room W178a) |
-| November 16, 2026, 3:30 pm - 4:00 pm CST | [CI for E4S: Build and Test Automation for a Containerized HPC-AI Software Stack](https://sc26.conference-program.com/presentation/?id=ws_canopie105&sess=sess128) (CANOPIE-HPC workshop talk) | SC26, Chicago, IL (Room W181c) |
-| November 17, 2026, 10:00 am - 5:00 pm CST | [Union of Containers: Layered Software Stacks with Cross-Container Dependency Reuse for HPC](https://sc26.conference-program.com/presentation/?id=rpost284&sess=sess313) (poster) | SC26, Chicago, IL (Skyline Ballroom North Pre-Function) |
+No upcoming events are scheduled at this time. Check back soon.
 
 
 ### Past Events
 
 | Date | Event | Location |
 |------|--------|-----------|
+| November 17, 2026, 10:00 am - 5:00 pm CST | [Union of Containers: Layered Software Stacks with Cross-Container Dependency Reuse for HPC](https://sc26.conference-program.com/presentation/?id=rpost284&sess=sess313) (poster) | SC26, Chicago, IL (Skyline Ballroom North Pre-Function) |
+| November 16, 2026, 3:30 pm - 4:00 pm CST | [CI for E4S: Build and Test Automation for a Containerized HPC-AI Software Stack](https://sc26.conference-program.com/presentation/?id=ws_canopie105&sess=sess128) (CANOPIE-HPC workshop talk) | SC26, Chicago, IL (Room W181c) |
+| November 16, 2026, 9:00 am - 9:20 am CST | [E4S: An HPC-AI Software Ecosystem for Science](https://sc26.conference-program.com/presentation/?id=ws_scc102&sess=sess138) (workshop talk) | SC26, Chicago, IL (Room W178a) |
+| November 16, 2026, 8:30 am - 5:00 pm CST | [Understanding Communication Performance in Large-Scale Codes: A Practical Guide](https://sc26.conference-program.com/presentation/?id=tut138&sess=sess176) (tutorial) | SC26, Chicago, IL (Room W183c) |
+| November 15, 2026, 8:30 am - 5:00 pm CST | [Using Containers to Accelerate HPC](https://sc26.conference-program.com/presentation/?id=tut164&sess=sess181) | SC26, Chicago, IL |
 | June 22, 2026, 2:00 pm–6:00 pm CEST | [Using Containers to Accelerate HPC](https://isc.app.swapcard.com/widget/event/isc-high-performance-2026/planning/UGxhbm5pbmdfNDM5MDIxNw%3D%3D)⁠￼ [(tutorial materials⁠)](https://sc-tutorial.supercontainers.org/) | ISC26, Hamburg, Germany |
 | March 16, 2026 11:55am - 12:10pm CDT | [E4S: A Platform for CI/CD for HPC and AI](https://hpsf2026.sched.com/event/2HAMo/e4s-a-platform-for-cicd-for-hpc-and-ai-sameer-shende-university-of-oregon) | HPSFCon, Chicago |
 | March 17, 2026 10:45am - 11:00am CDT | [AI as a First-Class Component of Scientific Software Infrastructure](https://hpsf2026.sched.com/event/2Ei88/ai-as-a-first-class-component-of-scientific-software-infrastructure-michael-heroux-paratools-inc) | HPSFCon, Chicago |
