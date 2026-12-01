@@ -289,7 +289,7 @@ spack load <name>
 
 - Official documentation: https://spack.readthedocs.io  
 - Package index: https://packages.spack.io  
-- Tutorials: https://spack.io/tutorials  
+- Tutorials: https://spack-tutorial.readthedocs.io/  
 - GitHub: https://github.com/spack/spack  
 
 ---

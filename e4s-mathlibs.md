@@ -43,7 +43,7 @@ In summary: for scientifically credible, performant, maintainable and portable c
 ---
 
 # Overview of Main Math Library Categories in E4S  
-Below are summary tables categorised by solver type. These are representative of key libraries in release 25.06 (as of June 2025) and reflect what you might expect to find in the “Math libraries” family of E4S. They are not exhaustive but provide a useful map for a newcomer.
+Below are summary tables categorised by solver type. These are representative of key libraries in recent E4S releases and reflect what you might expect to find in the “Math libraries” family of E4S. They are not exhaustive but provide a useful map for a newcomer.
 
 ### **Meshing, Discretization, and Adaptive Mesh Refinement**
 
@@ -114,7 +114,7 @@ Here are recommended steps for a newcomer:
 
 1. **Clarify your problem type** – Are you solving large sparse linear systems (e.g., from discretised PDEs)? Do you need eigenvalues? Are you integrating time-dependent ODEs/DAEs? Is the core problem an optimization? Is stochastic/UQ involved? The category helps determine the solver family.
 
-2. **Check interoperability and dependencies** – Ensure the library you pick is included and supported in E4S 25.06, and works with your platform (CPU type, GPU type, MPI version). E4S provides containers and build recipes for many architectures.
+2. **Check interoperability and dependencies** – Ensure the library you pick is included and supported in the current E4S release, and works with your platform (CPU type, GPU type, MPI version). E4S provides containers and build recipes for many architectures.
 
 3. **Start with a simple example** – Each library typically provides tutorial codes (e.g., PETSc tutorials, SUNDIALS examples, TAO examples). Run a small problem to verify your build and environment.
 

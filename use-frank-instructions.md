@@ -241,8 +241,8 @@ sync:
  GITHUB_TOKEN: $GITHUB_TOKEN
  GITLAB_SSH_KEY_BASE64: $GITLAB_SSH_KEY_BASE64
  script:
- - wget https://raw.githubusercontent.com/spack/spackinfrastructure/refs/heads/main/images/gh-gl-sync/SpackCIBridge.py
- - wget https://raw.githubusercontent.com/spack/spackinfrastructure/refs/heads/main/images/gh-gl-sync/requirements.txt
+ - wget https://raw.githubusercontent.com/spack/spack-infrastructure/refs/heads/main/images/gh-gl-sync/SpackCIBridge.py
+ - wget https://raw.githubusercontent.com/spack/spack-infrastructure/refs/heads/main/images/gh-gl-sync/requirements.txt
  - pip3 install -r requirements.txt
  - pip3 install requests==2.32.2
  - python3 ./SpackCIBridge.py "trilinos/Trilinos"

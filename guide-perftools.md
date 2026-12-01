@@ -13,7 +13,7 @@ sidebar:
 
 ## Introduction
 
-Selecting a suitable performance tool from the E4S suite depends on understanding your target system, application characteristics, and desired insights. The E4S 25.06 release includes a range of profiling, tracing, analysis, and performance modeling tools that cover CPU, GPU, memory, network, and I/O performance. 
+Selecting a suitable performance tool from the E4S suite depends on understanding your target system, application characteristics, and desired insights. The current E4S release includes a range of profiling, tracing, analysis, and performance modeling tools that cover CPU, GPU, memory, network, and I/O performance. 
 
 Performance tools can operate at different scales (intra-node vs inter-node), use various data collection methods (sampling, tracing, instrumentation), and integrate with compilers or runtime systems. Choosing the right tool requires balancing the level of detail, overhead, portability, and ease of use.
 

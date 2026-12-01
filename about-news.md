@@ -47,9 +47,9 @@ No upcoming events are scheduled at this time. Check back soon.
 | November 18, 2024 | [SC24 Tutorial: Using Containers to Accelerate HPC](https://sc24.conference-program.com/presentation/?id=tut110&sess=sess405) at the [Supercomputing 2024](https://sc24.supercomputing.org) | Atlanta, GA |
 | March 7, 2024 | [E4S and Programming Toolkits](https://www.energyhpc.rice.edu/workshops-2024) at the [Rice Energy Conference](https://www.energyhpc.rice.edu) | Rice University, Houston, TX |
 | August 25, 2022 | [E4S at NERSC](https://oaciss.uoregon.edu/E4S-IAW21) ([Slides](https://www.nersc.gov/users/training/events/e4s-at-nersc-2022/)) | NERSC, Berkeley, CA |
-| June 14–15, 2021 | [Getting Started with E4S for Industry and Agencies](https://oaciss.uoregon.edu/E4S-IAW21) ([Slides](https://e4s.io/talks/E4S_IAW21.pdf)) | Online |
+| June 14–15, 2021 | [Getting Started with E4S for Industry and Agencies](https://oaciss.uoregon.edu/E4S-IAW21) ([Slides](https://oaciss.uoregon.edu/e4s/talks/E4S_IAW21.pdf)) | Online |
 | April 13, 2021 | [E4S BoF at ECP Annual Meeting](https://www.ecpannualmeeting.com) ([Video](https://youtu.be/5UbIUxYKb6o)) | Online |
-| April 12, 2021 | [E4S Tutorial at ECP Annual Meeting](https://www.ecpannualmeeting.com) ([Video](https://youtu.be/vGKgAXtSFu0), [Slides](https://e4s.io/talks/E4S_Tut_ECP_AM21.pdf)) | Online |
+| April 12, 2021 | [E4S Tutorial at ECP Annual Meeting](https://www.ecpannualmeeting.com) ([Video](https://youtu.be/vGKgAXtSFu0), [Slides](https://oaciss.uoregon.edu/e4s/talks/E4S_Tut_ECP_AM21.pdf)) | Online |
 | January 13, 2021 | [E4S Webinar](https://www.exascaleproject.org/event/e4s-210113) | Online |
 | September 24, 2020 | [Second E4S Forum Workshop at EuroMPI/USA'20](https://oaciss.uoregon.edu/E4S-Forum20) | Austin, TX |
 | November 19, 2019 | [E4S BoF at SC19](https://sc19.supercomputing.org/session/?sess=sess269) | Denver, CO |

@@ -47,11 +47,11 @@ E4S thus bridges the growing intersection between traditional simulation-based c
 
 | Product | Description | Website |
 |----------|--------------|----------|
-| TorchSWE | Torch-based shallow water equation solver demonstrating physics-informed AI for PDEs | https://github.com/torchswe/torchswe |
+| TorchSWE | Torch-based shallow water equation solver demonstrating physics-informed AI for PDEs | https://github.com/piyueh/TorchSWE |
 | Modulus | NVIDIA-supported framework for physics-informed neural networks (PINNs) and operator learning | https://developer.nvidia.com/modulus |
 | Colmena | Toolkit for steering AI-driven campaigns and adaptive sampling in HPC environments | https://github.com/exalearn/colmena |
 | DeepHyper | Scalable hyperparameter optimization and neural architecture search framework for HPC systems | https://deephyper.readthedocs.io |
-| SmartSim | Orchestration framework for coupling AI/ML models with HPC simulations | https://www.craylabs.org/docs/smartsim |
+| SmartSim | Orchestration framework for coupling AI/ML models with HPC simulations | https://github.com/CrayLabs/SmartSim |
 | AI4S (AI for Science) Tools | DOE-developed toolkits for applying machine learning to scientific simulations and experiments | https://ai4science.energy.gov |
 | Maestro Workflow | Workflow manager enabling AI-driven orchestration and resource coordination | https://github.com/LLNL/maestrowf |
 
@@ -63,7 +63,7 @@ E4S thus bridges the growing intersection between traditional simulation-based c
 |---------|----------|--------------|----------|
 | NVIDIA | cuDNN | GPU-accelerated primitives for deep neural networks, used by TensorFlow and PyTorch | https://developer.nvidia.com/cudnn |
 | NVIDIA | TensorRT | Inference optimizer and runtime for high-performance deep learning inference | https://developer.nvidia.com/tensorrt |
-| AMD | MIOpen | Deep learning primitives library optimized for ROCm GPUs | https://rocmdocs.amd.com/projects/miopen |
+| AMD | MIOpen | Deep learning primitives library optimized for ROCm GPUs | https://rocm.docs.amd.com/projects/MIOpen/en/latest/ |
 | AMD | ROCm AI Stack | Integrated AI software stack including PyTorch and TensorFlow with ROCm backend | https://rocmdocs.amd.com/en/latest/ |
 | Intel | oneDNN | Deep Neural Network Library optimized for Intel CPUs and GPUs | https://github.com/oneapi-src/oneDNN |
 | Intel | OpenVINO | Toolkit for optimizing and deploying AI inference across Intel devices | https://www.intel.com/openvino |

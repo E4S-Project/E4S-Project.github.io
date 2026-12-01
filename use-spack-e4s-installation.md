@@ -11,7 +11,7 @@ sidebar:
 
 ## Manual Installation Instructions
 
-The instructions on this page provide specific guidance for using Spack to install E4S.  See [Finding and installing products using Spack](/use-spack-installation/) for general Spack instruction on how to install individual E4S-related products.
+The instructions on this page provide specific guidance for using Spack to install E4S.  See [Finding and installing products using Spack](/spack-installation/) for general Spack instruction on how to install individual E4S-related products.
 
 ### Instructions
 
@@ -72,5 +72,5 @@ Please contact Sameer Shende at sameer [at] cs.uoregon.edu if you have any quest
 - [Spack Environments Documentation](https://spack.readthedocs.io/en/latest/environments.html)
 - [Spack Build Cache Documentation](https://spack.readthedocs.io/en/latest/binary_caches.html)
 - [E4S Model Environment Repository](https://github.com/E4S-Project/e4s)
-- [E4S 25.06 Model Environments](https://github.com/E4S-Project/e4s/tree/master/environments/25.06)
+- [E4S Model Environments](https://github.com/E4S-Project/e4s/tree/master/environments)
 - [E4S Homepage](https://e4s.io)
