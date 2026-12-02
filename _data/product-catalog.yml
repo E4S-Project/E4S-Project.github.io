@@ -2729,8 +2729,8 @@
     {
       "name": "CHANGES.md",
       "url": "https://github.com/AMReX-Codes/amrex/blob/HEAD/CHANGES.md",
-      "timestamp": "2026-11-02 16:12:53",
-      "content": "<h1>26.11</h1>\n<p>## Highlights:</p>\n<ul>\n<li>Composite (all AMR levels) solves with hypre or AlgMG\n    HypreMLABecLap: IJ assembly mode with hypre or AlgMG backend (#6082)\n    HypreMLNodeLap: composite (all AMR levels) nodal solve with hypre or AlgMG (#6083)\n    HypreMLABecLap: faster repeated setups in IJ mode; AlgMG keeps its hierarchy (#6142)\n    HypreIJIface: hypre error checks, non-finite residual check, ILUT keys (#6081)</li>\n</ul>"
+      "timestamp": "2026-12-01 16:36:00",
+      "content": "<h1>26.12</h1>\n<p>## Highlights:</p>\n<ul>\n<li>MLMG: mixed precision\n    MLMG: mixed precision with single precision multigrid cycles (#6180)\n    MLNodeLaplacian: mixed precision (#6185)\n    MLTensorOp: mixed precision (#6186)\n    <code>LPInfo::setMixedPrecision(true)</code> runs the multigrid cycles in single\n    precision while the solution, the right-hand side and the residual\n    stay in double precision, so the solver still reaches the requested</li>\n</ul>"
     },
     {
       "name": "CITATION.cff",
@@ -4070,7 +4070,7 @@
       ]
     }
   ],
-  "last_updated": "2026-11-03 21:39:57"
+  "last_updated": "2026-12-01 16:36:00"
 },
 {
   "name": "ARBORX",
@@ -9630,8 +9630,8 @@
     {
       "name": "NEWS.md",
       "url": "https://github.com/flux-framework/flux-core/blob/HEAD/NEWS.md",
-      "timestamp": "2026-11-03 15:43:04",
-      "content": "<h2>flux-core version 0.91.0 - 2026-11-03</h2>\n<h2>New Features</h2>\n<ul>\n<li>jobtap: add <code>flux_jobtap_dependency_check ()</code> for checking a dependency\n   in a job (#7877)</li>\n<li>shell: add support for PMI-1.2 and group barriers (#7862)</li>\n<li>shell: factor out PMI kvs for use by other process managers (#7856)</li>\n<li>support queue membership by hostlist (#7846)</li>\n<li>python: add <code>parse_timestamp()</code> (#7853)</li>\n</ul>"
+      "timestamp": "2026-12-02 03:07:00",
+      "content": "<h2>flux-core version 0.92.0 - 2026-12-01</h2>\n<p>This release fixes two security issues in multi-user Flux instances.\nSites that run a multi-user instance should upgrade. See the advisories\nfor details.</p>\n<p>Compatibility notes:</p>\n<ul>\n<li>The job temporary directory <code>FLUX_JOB_TMPDIR</code> now has a random suffix.\n   Use <code>FLUX_JOB_TMPDIR</code> or <code>{{tmpdir}}</code> instead of building the path, and</li>\n</ul>"
     },
     {
       "name": "LICENSE",
@@ -10240,7 +10240,7 @@
       ]
     }
   ],
-  "last_updated": "2026-11-03 15:43:04"
+  "last_updated": "2026-12-02 03:07:00"
 },
 {
   "name": "FORTRILINOS",
@@ -12235,7 +12235,7 @@
     {
       "name": "release_docs/CHANGELOG.md",
       "url": "https://github.com/HDFGroup/hdf5/blob/HEAD/release_docs/CHANGELOG.md",
-      "timestamp": "2026-11-30 21:37:21",
+      "timestamp": "2026-12-01 16:22:30",
       "content": "<p>v2.4.0 --- November X , 2026</p>\n<h1>🔺 HDF5 Changelog</h1>\n<p>All notable changes to this project will be documented in this file. This document describes the differences between this release and the previous\nHDF5 release, platforms tested, and known problems in this release.</p>\n<p>For releases prior to version 2.0.0, please see the release.txt file and for more details check the HISTORY*.txt files in the HDF5 source.</p>"
     }
   ],
@@ -14311,7 +14311,7 @@
       ]
     }
   ],
-  "last_updated": "2026-11-30 21:37:21"
+  "last_updated": "2026-12-01 16:22:30"
 },
 {
   "name": "HPCTOOLKIT",
@@ -24707,7 +24707,7 @@
     {
       "name": "README.rst",
       "url": "https://github.com/ICLDisco/parsec/blob/HEAD/README.rst",
-      "timestamp": "2022-03-03 21:46:00",
+      "timestamp": "2026-12-01 17:47:14",
       "content": "PaRSEC\n======\n\nPaRSEC: the Parallel Runtime Scheduler and Execution Controller for\nmicro-tasks on distributed heterogeneous systems.\n\nFeatures\n--------\n\nPaRSEC_ is a generic framework for architecture aware scheduling and\nmanagement of micro-tasks on distributed many-core heterogeneous\narchitectures. Applications are expressed as a Direct Acyclic Graph of tasks\nwith labeled edges designating data dependencies. PaRSEC assigns computation"
     },
     {
@@ -25096,7 +25096,7 @@
       ]
     }
   ],
-  "last_updated": "2026-10-27 01:51:11"
+  "last_updated": "2026-12-01 17:47:14"
 },
 {
   "name": "PETSC",
@@ -51969,8 +51969,8 @@
     {
       "name": "CONTRIBUTING.md",
       "url": "https://github.com/ECP-WarpX/WarpX/blob/HEAD/CONTRIBUTING.md",
-      "timestamp": "2026-11-25 16:59:39",
-      "content": "<p>(developers-contributing)=</p>\n<h1>Contribute to WarpX</h1>\n<p>We welcome new contributors!\nHere is how to participate to the WarpX development.</p>\n<h2>Git workflow</h2>\n<p>The WarpX project uses <a href=\"https://git-scm.com\">Git</a> for version control.\nIf you are new to Git, you can follow <a href=\"https://swcarpentry.github.io/git-novice/\">this tutorial</a>.</p>\n<h3>What to do when</h3>\n<h4>Issues</h4>\n<p><a href=\"https://github.com/BLAST-WarpX/warpx/issues\">Issues</a> are used to track tasks that the contributors and/or maintainers can work on.</p>"
+      "timestamp": "2026-12-01 17:55:54",
+      "content": "<p>(developers-contributing)=</p>\n<h1>Contribute to WarpX</h1>\n<p>We welcome new contributors!</p>\n<p>(developers-contributing-ai)=</p>\n<h2>Using AI tools</h2>\n<p>You may use AI tools, such as large language models (LLMs), to help you contribute to WarpX.\nHowever, <strong>you are responsible for everything you contribute</strong>, including code, documentation, pull request descriptions, and comments, whether you wrote it yourself or an AI tool generated it.</p>"
     },
     {
       "name": "CODE_OF_CONDUCT.md",
@@ -52147,7 +52147,7 @@
       ]
     }
   ],
-  "last_updated": "2026-11-25 16:59:39"
+  "last_updated": "2026-12-01 17:55:54"
 },
 {
   "name": "GPTUNE",
@@ -55861,7 +55861,7 @@
     {
       "name": "README.md",
       "url": "https://github.com/plumed/plumed2/blob/HEAD/README.md",
-      "timestamp": "2026-11-27 18:41:07",
+      "timestamp": "2026-12-01 08:14:51",
       "content": "<h2>Branches and releases</h2>\n<p>Several branches and tags are stored on the git repository.</p>\n<p>Branches named <code>v2.X</code> correspond to release branches.</p>\n<p>Master branch may contain non tested features and is not expected to be used by non-developers.\nIt typically contains features that will be available on the next release.</p>\n<p>Tags named <code>v2.XbY</code> correspond to beta releases, use it with care.\nTags named <code>v2.X.Y</code> correspond to official releases, use the latest available.</p>"
     },
     {
@@ -56127,7 +56127,7 @@
       ]
     }
   ],
-  "last_updated": "2026-11-27 18:41:07"
+  "last_updated": "2026-12-01 08:14:51"
 },
 {
   "name": "METALL",
@@ -57116,12 +57116,12 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/google/jax/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-12-01 01:53:07",
+      "timestamp": "2026-12-02 00:40:16",
       "content": "<h1>Change log</h1>\n<p>Best viewed <a href=\"https://docs.jax.dev/en/latest/changelog.html\">here</a>.\nFor the changes specific to the experimental Pallas APIs,\nsee {ref}<code>pallas-changelog</code>.</p>\n<p>JAX follows Effort-based versioning; for a discussion of this and JAX&#x27;s API\ncompatibility policy, refer to {ref}<code>api-compatibility</code>. For the Python and\nNumPy version support policy, refer to {ref}<code>version-support-policy</code>.</p>\n<h2>Unreleased</h2>"
     }
   ],
   "deployment": [],
-  "last_updated": "2026-12-01 01:53:07"
+  "last_updated": "2026-12-02 00:40:16"
 },
 {
   "name": "PANDAS",
@@ -57347,14 +57347,14 @@
     {
       "name": "README.md",
       "url": "https://github.com/openai/openai-python/blob/HEAD/README.md",
-      "timestamp": "2026-11-24 00:37:10",
+      "timestamp": "2026-12-01 18:04:45",
       "content": "<h1>OpenAI Python API library</h1>\n<p><a href=\"https://pypi.org/project/openai/\">)</a></p>\n<p>The OpenAI Python library provides convenient access to the OpenAI REST API from any Python 3.10+\napplication. The library includes type definitions for all request params and response fields,\nand offers both synchronous and asynchronous clients powered by <a href=\"https://httpx2.pydantic.dev/\">HTTPX2</a>.</p>\n<p>It is generated from our <a href=\"https://github.com/openai/openai-openapi\">OpenAPI specification</a>.</p>"
     },
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/openai/openai-python/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-11-30 21:15:11",
-      "content": "<h1>Changelog</h1>\n<h2><a href=\"https://github.com/openai/openai-python/compare/v3.60.0...v3.61.0\">3.61.0</a> (2026-11-30)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>api:</strong> deprecate Evals and saved prompt references (<a href=\"https://github.com/openai/openai-python/issues/4351\">#4351</a>) (<a href=\"https://github.com/openai/openai-python/commit/d46cf5be1ca1e71d5bfb1c4828dec9ff93c45dd5\">d46cf5b</a>)</li>\n</ul>\n<h3>Bug Fixes</h3>\n<ul>\n<li>honor module base URL changes for WebSocket connections (<a href=\"https://github.com/openai/openai-python/issues/4319\">#4319</a>) (<a href=\"https://github.com/openai/openai-python/commit/3146a6d3e1b9fbc5c18cf3b4f0244b3b86ae45fa\">3146a6d</a>)</li>\n</ul>"
+      "timestamp": "2026-12-02 02:30:23",
+      "content": "<h1>Changelog</h1>\n<h2><a href=\"https://github.com/openai/openai-python/compare/v3.62.1...v3.62.2\">3.62.2</a> (2026-12-02)</h2>\n<h3>Bug Fixes</h3>\n<ul>\n<li><strong>api:</strong> support websockets 17 in the realtime extra (<a href=\"https://github.com/openai/openai-python/issues/4359\">#4359</a>) (<a href=\"https://github.com/openai/openai-python/commit/358c61e59107a7ce7c304c12c8e7ec28a84c65e0\">358c61e</a>)</li>\n</ul>\n<h2><a href=\"https://github.com/openai/openai-python/compare/v3.62.0...v3.62.1\">3.62.1</a> (2026-12-02)</h2>"
     },
     {
       "name": "LICENSE",
@@ -57364,7 +57364,7 @@
     }
   ],
   "deployment": [],
-  "last_updated": "2026-11-30 21:15:11"
+  "last_updated": "2026-12-02 02:30:23"
 },
 {
   "name": "DEEPHYPER",
