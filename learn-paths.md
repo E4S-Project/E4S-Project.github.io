@@ -26,7 +26,7 @@ Graduate students, postdocs, and new staff getting oriented.
 Domain scientists and research programmers building or modernizing applications.
 
 1. [Orientation](/learn-orientation/)
-2. [Quick Starts](/learn-quick-starts/) — pick the one matching your stack (PyTorch, TensorFlow, NeMo, BioNeMo, vLLM, HYPRE, LAMMPS, or ParaView)
+2. [Quick Starts](/learn-quick-starts/) — pick the one matching your stack (PyTorch, TensorFlow, vLLM, HYPRE, LAMMPS, or ParaView)
 3. [Core Competencies](/learn-core/) — especially [composing multiple libraries](/kokkos-hypre/)
 4. [Advanced Topics](/learn-advanced/) — the product-family guide matching your domain
 
