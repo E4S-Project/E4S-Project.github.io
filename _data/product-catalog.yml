@@ -12235,7 +12235,7 @@
     {
       "name": "release_docs/CHANGELOG.md",
       "url": "https://github.com/HDFGroup/hdf5/blob/HEAD/release_docs/CHANGELOG.md",
-      "timestamp": "2026-12-01 16:22:30",
+      "timestamp": "2026-12-02 19:55:56",
       "content": "<p>v2.4.0 --- November X , 2026</p>\n<h1>🔺 HDF5 Changelog</h1>\n<p>All notable changes to this project will be documented in this file. This document describes the differences between this release and the previous\nHDF5 release, platforms tested, and known problems in this release.</p>\n<p>For releases prior to version 2.0.0, please see the release.txt file and for more details check the HISTORY*.txt files in the HDF5 source.</p>"
     }
   ],
@@ -14311,7 +14311,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-01 16:22:30"
+  "last_updated": "2026-12-02 19:55:56"
 },
 {
   "name": "HPCTOOLKIT",
@@ -21087,7 +21087,7 @@
     {
       "name": "CHANGELOG",
       "url": "https://github.com/mfem/mfem/blob/HEAD/CHANGELOG",
-      "timestamp": "2026-11-30 17:08:51",
+      "timestamp": "2026-12-02 04:23:15",
       "content": "                    Finite Element Discretization Library\n                                   __\n                       _ __ ___   / _|  ___  _ __ ___\n                      | &#x27;_ ` _ \\ | |_  / _ \\| &#x27;_ ` _ \\\n                      | | | | | ||  _||  __/| | | | | |\n\n                               https://mfem.org\n\nVersion 4.10.1 (development)\n============================\n\nGPU computing\n-------------"
     },
     {
@@ -21712,7 +21712,7 @@
       ]
     }
   ],
-  "last_updated": "2026-11-30 17:08:51"
+  "last_updated": "2026-12-02 04:23:15"
 },
 {
   "name": "MPICH",
@@ -42424,7 +42424,7 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/LLNL/conduit/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-12-01 02:03:01",
+      "timestamp": "2026-12-02 17:56:27",
       "content": "<h1>Conduit Changelog</h1>\n<p>Notable changes to Conduit are documented in this file.</p>\n<p>The format is based on <a href=\"https://keepachangelog.com/en/1.0.0/\">Keep a Changelog</a>,\nand this project aspires to adhere to <a href=\"https://semver.org/spec/v2.0.0.html\">Semantic Versioning</a>.</p>\n<h2>Unreleased</h2>\n<h3>Added</h3>\n<h4>General</h4>\n<h4>Conduit</h4>\n<ul>\n<li>Added <code>CONDUIT_INDEX_KIND</code> to the Fortran <code>conduit</code> module, the integer kind of <code>conduit_index_t</code>.</li>\n</ul>"
     },
     {
@@ -43232,7 +43232,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-01 02:03:01"
+  "last_updated": "2026-12-02 17:56:27"
 },
 {
   "name": "QUO",
@@ -52308,7 +52308,7 @@
     {
       "name": "RELEASE-NOTES.md",
       "url": "https://github.com/LLNL/axom/blob/HEAD/RELEASE-NOTES.md",
-      "timestamp": "2026-11-17 20:39:50",
+      "timestamp": "2026-12-02 20:18:14",
       "content": "<h1>Axom Software Release Notes</h1>\n<p>Notes describing significant changes in each Axom release are documented in this file.</p>\n<p>The format of this file is based on <a href=\"http://keepachangelog.com/en/1.0.0/\">Keep a Changelog</a>.</p>\n<p>The Axom project release numbers follow <a href=\"http://semver.org/spec/v2.0.0.html\">Semantic Versioning</a>.</p>\n<h2>[Unreleased] - Release date yyyy-mm-dd</h2>\n<h3>Added</h3>\n<ul>\n<li>Axom&#x27;s host execution-space default allocator is now a configure-time policy. The default policy is malloc, regardless</li>\n</ul>"
     },
     {
@@ -52610,7 +52610,7 @@
       ]
     }
   ],
-  "last_updated": "2026-11-17 20:39:50"
+  "last_updated": "2026-12-02 20:18:14"
 },
 {
   "name": "BRICKS",
@@ -55861,7 +55861,7 @@
     {
       "name": "README.md",
       "url": "https://github.com/plumed/plumed2/blob/HEAD/README.md",
-      "timestamp": "2026-12-01 08:14:51",
+      "timestamp": "2026-12-02 14:19:23",
       "content": "<h2>Branches and releases</h2>\n<p>Several branches and tags are stored on the git repository.</p>\n<p>Branches named <code>v2.X</code> correspond to release branches.</p>\n<p>Master branch may contain non tested features and is not expected to be used by non-developers.\nIt typically contains features that will be available on the next release.</p>\n<p>Tags named <code>v2.XbY</code> correspond to beta releases, use it with care.\nTags named <code>v2.X.Y</code> correspond to official releases, use the latest available.</p>"
     },
     {
@@ -56127,7 +56127,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-01 08:14:51"
+  "last_updated": "2026-12-02 14:19:23"
 },
 {
   "name": "METALL",
@@ -57116,12 +57116,12 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/google/jax/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-12-02 00:40:16",
+      "timestamp": "2026-12-02 01:26:31",
       "content": "<h1>Change log</h1>\n<p>Best viewed <a href=\"https://docs.jax.dev/en/latest/changelog.html\">here</a>.\nFor the changes specific to the experimental Pallas APIs,\nsee {ref}<code>pallas-changelog</code>.</p>\n<p>JAX follows Effort-based versioning; for a discussion of this and JAX&#x27;s API\ncompatibility policy, refer to {ref}<code>api-compatibility</code>. For the Python and\nNumPy version support policy, refer to {ref}<code>version-support-policy</code>.</p>\n<h2>Unreleased</h2>"
     }
   ],
   "deployment": [],
-  "last_updated": "2026-12-02 00:40:16"
+  "last_updated": "2026-12-02 01:26:31"
 },
 {
   "name": "PANDAS",
@@ -57250,7 +57250,7 @@
     {
       "name": "README.md",
       "url": "https://github.com/opencv/opencv/blob/HEAD/README.md",
-      "timestamp": "2026-09-21 10:54:51",
+      "timestamp": "2026-12-02 11:29:10",
       "content": "<h2>OpenCV: Open Source Computer Vision Library</h2>\n<h3>Resources</h3>\n<ul>\n<li>Homepage: &lt;https://opencv.org&gt;</li>\n<li>Courses: &lt;https://opencv.org/courses&gt;</li>\n<li>Docs: &lt;https://docs.opencv.org/5.x/&gt;</li>\n<li>Q&amp;A forum: &lt;https://forum.opencv.org&gt;</li>\n<li>previous forum (read only): &lt;http://answers.opencv.org&gt;</li>\n<li>Issue tracking: &lt;https://github.com/opencv/opencv/issues&gt;</li>\n<li>Additional OpenCV functionality: &lt;https://github.com/opencv/opencv_contrib&gt;</li>\n</ul>"
     },
     {
@@ -57267,7 +57267,7 @@
     }
   ],
   "deployment": [],
-  "last_updated": "2026-09-21 10:54:51"
+  "last_updated": "2026-12-02 11:29:10"
 },
 {
   "name": "HOROVOD",
