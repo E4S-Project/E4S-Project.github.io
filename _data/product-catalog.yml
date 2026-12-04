@@ -674,7 +674,7 @@
     {
       "name": "README.md",
       "url": "https://github.com/LLNL/STAT/blob/HEAD/README.md",
-      "timestamp": "2026-11-30 00:15:17",
+      "timestamp": "2026-12-03 13:08:49",
       "content": "<h1>STAT: Stack Trace Analysis Tool</h1>\n<p><a href=\"https://software.llnl.gov/STAT/\">Read the STAT User Guide</a></p>\n<h3>OVERVIEW</h3>\n<p>The Stack Trace Analysis Tool (STAT) is a highly scalable, lightweight tool that gathers and merges stack traces from all of the processes of a parallel application to form call graph prefix trees.</p>\n<p>STAT generates two prefix trees termed 2D-trace-space and 3D-trace-space-time. The 2D-trace-space prefix tree is a merge of a single stack trace from each task in the parallel application. The 3D-trace-space-time prefix tree is a merge of several stack traces from each task gathered over time. The latter provides insight into whether tasks are making progress or are in a hang state (livelock, deadlock, infiite loop, etc.). The call graph prefix trees also identify processes equivalence classes, processes exhibitin similar behavior with respect to their call paths. A representative task from each equivalence class can then be fed into a full-featured debugger for root cause analysis at a manageable scale.</p>"
     },
     {
@@ -730,7 +730,7 @@
       ]
     }
   ],
-  "last_updated": "2026-11-30 00:15:17"
+  "last_updated": "2026-12-03 13:08:49"
 },
 {
   "name": "ARCHER",
@@ -16847,8 +16847,8 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/kokkos/kokkos/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-11-11 13:36:55",
-      "content": "<h1>CHANGELOG</h1>\n<h2>5.3.0</h2>\n<p><a href=\"https://github.com/kokkos/kokkos/compare/5.2.2...5.3.0\">Full Changelog</a></p>\n<h3>Features:</h3>\n<ul>\n<li>NextSilicon backend (close to feature complete)</li>\n<li>Introduce <code>DefaultMemorySpace</code> and <code>DefaultHostMemorySpace</code> type aliases <a href=\"https://github.com/kokkos/kokkos/pull/9560\">#9560</a>.</li>\n<li>Introduce a new top level parallel construct: <code>single</code>. It allow users to execute non-parallel code on device, potentially returning a value <a href=\"https://github.com/kokkos/kokkos/pull/8123\">#8123</a></li>\n</ul>"
+      "timestamp": "2026-12-03 15:05:08",
+      "content": "<h1>CHANGELOG</h1>\n<h2>5.3.1</h2>\n<p><a href=\"https://github.com/kokkos/kokkos/compare/5.3.0...5.3.1\">Full Changelog</a></p>\n<h3>Bug Fixes</h3>\n<ul>\n<li>Work around a bogus warning from GCC 12.1-12.3 in the <code>MDRangePolicy</code> precondition check <a href=\"https://github.com/kokkos/kokkos/pull/9772\">#9772</a></li>\n</ul>\n<h4>SIMD:</h4>\n<ul>\n<li>Restore the conversion operator and constructor from host intrinsic types for AVX2 <a href=\"https://github.com/kokkos/kokkos/pull/9733\">#9733</a></li>\n</ul>"
     },
     {
       "name": "LICENSE",
@@ -18850,7 +18850,7 @@
       ]
     }
   ],
-  "last_updated": "2026-11-11 13:36:55"
+  "last_updated": "2026-12-03 15:05:08"
 },
 {
   "name": "KOKKOS-KERNELS",
@@ -21731,13 +21731,13 @@
     {
       "name": "README.md",
       "url": "https://github.com/pmodels/mpich/blob/HEAD/README.md",
-      "timestamp": "2026-07-12 18:17:44",
+      "timestamp": "2026-12-03 16:29:25",
       "content": "<h1>MPICH</h1>\n<p>MPICH is a high-performance and widely portable implementation of the Message Passing Interface (MPI) standard from the Argonne National Laboratory. This implementation provides all MPI functions and features required by the standard with comprehensive support for parallel computing applications.</p>\n<p>MPICH is widely adopted by multiple vendor partners including Intel, Hewlett Packard Enterprise (HPE), ParTec, Ohio State University (X-ScaleSolutions), and has been deployed on many Top 500 HPC systems.</p>"
     },
     {
       "name": "CHANGES",
       "url": "https://github.com/pmodels/mpich/blob/HEAD/CHANGES",
-      "timestamp": "2026-11-14 20:24:46",
+      "timestamp": "2026-12-03 16:34:16",
       "content": "===============================================================================\n                               Changes in 5.1\n===============================================================================\n# MPICH is relicensed under the Apache License 2.0. Source files carry SPDX\n  license identifiers.\n\n## MPI ABI and Fortran\n\n# Support building both MPICH-native and MPI Standard ABI libraries simultaneously"
     },
     {
@@ -21865,7 +21865,7 @@
       ]
     }
   ],
-  "last_updated": "2026-11-14 20:24:46"
+  "last_updated": "2026-12-03 16:34:16"
 },
 {
   "name": "OPENMPI",
@@ -24713,8 +24713,8 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/ICLDisco/parsec/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-10-27 01:51:11",
-      "content": "<p>This file contains the main features as well as overviews of specific\nchanges to this project (since v1.1.0).</p>\n<p>The format is based on <a href=\"https://keepachangelog.com/en/1.0.0/\">Keep a Changelog</a>,\nand this project adheres to <a href=\"https://semver.org/spec/v2.0.0.html\">Semantic Versioning</a>.</p>\n<h2>v4.0.2411</h2>\n<h3>Added</h3>\n<ul>\n<li>PaRSEC API 4.0.</li>\n<li>Add DTD CUDA support including NEW tiles in DTD.</li>\n<li>Add RoCM/HIP device support.</li>\n</ul>"
+      "timestamp": "2026-12-03 01:12:05",
+      "content": "<p>This file contains the main features as well as overviews of specific\nchanges to this project (since v1.1.0).</p>\n<p>The format is based on <a href=\"https://keepachangelog.com/en/1.0.0/\">Keep a Changelog</a>,\nand this project adheres to <a href=\"https://semver.org/spec/v2.0.0.html\">Semantic Versioning</a>.</p>\n<h2>Unreleased</h2>\n<h3>Added</h3>\n<ul>\n<li>DTD: <code>PARSEC_ATOMIC_WRITE</code>, an access type with INOUT semantics towards the\n   accesses before and after it, but that does not order consecutive</li>\n</ul>"
     },
     {
       "name": "LICENSE.txt",
@@ -25096,7 +25096,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-01 17:47:14"
+  "last_updated": "2026-12-03 01:12:05"
 },
 {
   "name": "PETSC",
@@ -41623,13 +41623,13 @@
     {
       "name": "README.md",
       "url": "https://github.com/LLNL/zfp/blob/HEAD/README.md",
-      "timestamp": "2026-11-21 19:20:10",
+      "timestamp": "2026-12-03 04:27:08",
       "content": "<h1>ZFP</h1>\n<p>zfp is a compressed format for representing multidimensional floating-point\nand integer arrays.  zfp provides compressed-array classes that support high\nthroughput read and write random access to individual array elements.  zfp\nalso supports serial and parallel (OpenMP and CUDA) compression of whole\narrays, e.g., for applications that read and write large data sets to and\nfrom disk.</p>\n<p>zfp uses lossy but optionally error-bounded compression to achieve high</p>"
     },
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/LLNL/zfp/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-11-23 18:34:01",
+      "timestamp": "2026-12-03 22:00:27",
       "content": "<h1>Change Log</h1>\n<hr />\n<h2>Unreleased</h2>\n<h3>Added</h3>\n<ul>\n<li>A new code example, <code>chunk</code>, shows how to perform (de)compression in chunks.</li>\n<li>A new utility function <code>zfp_block_maximum_size()</code> returns maximum block size\n  for given scalar type, dimensionality, and compression mode.</li>\n<li><code>zfpy.__version__</code> for straightfoward access to the zfp version string in\n  Python.</li>\n<li>CMake installs now include a pkg-config file, <code>zfp.pc</code>.</li>\n</ul>"
     },
     {
@@ -42399,7 +42399,7 @@
       ]
     }
   ],
-  "last_updated": "2026-11-23 18:34:01"
+  "last_updated": "2026-12-03 22:00:27"
 },
 {
   "name": "CONDUIT",
@@ -52206,7 +52206,7 @@
     "Homepage": "https://www.dealii.org",
     "Accelerator Variants": "CUDA    ",
     "Spack Smoke Test": "Absent",
-    "E4S Testsuite Test": "Absent",
+    "E4S Testsuite Test": "Present",
     "Accelerator Support": "Product provides spack variants to enable accelerator support"
   },
   "docs": [
@@ -55861,7 +55861,7 @@
     {
       "name": "README.md",
       "url": "https://github.com/plumed/plumed2/blob/HEAD/README.md",
-      "timestamp": "2026-12-02 14:19:23",
+      "timestamp": "2026-12-03 12:37:52",
       "content": "<h2>Branches and releases</h2>\n<p>Several branches and tags are stored on the git repository.</p>\n<p>Branches named <code>v2.X</code> correspond to release branches.</p>\n<p>Master branch may contain non tested features and is not expected to be used by non-developers.\nIt typically contains features that will be available on the next release.</p>\n<p>Tags named <code>v2.XbY</code> correspond to beta releases, use it with care.\nTags named <code>v2.X.Y</code> correspond to official releases, use the latest available.</p>"
     },
     {
@@ -56127,7 +56127,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-02 14:19:23"
+  "last_updated": "2026-12-03 12:37:52"
 },
 {
   "name": "METALL",
@@ -57038,7 +57038,7 @@
     {
       "name": "RELEASE.md",
       "url": "https://github.com/tensorflow/tensorflow/blob/HEAD/RELEASE.md",
-      "timestamp": "2026-11-25 19:55:35",
+      "timestamp": "2026-12-02 21:15:29",
       "content": "<h1>Release 2.23.0</h1>\n<h2>TensorFlow</h2>\n<p>&lt;INSERT SMALL BLURB ABOUT RELEASE FOCUS AREA AND POTENTIAL TOOLCHAIN CHANGES&gt;</p>\n<h3>Breaking Changes</h3>\n<ul>\n<li><strong>Build System</strong>:<ul>\n<li>TensorFlow now requires Bazel <strong>8.8.2</strong> and builds with <strong>Bzlmod</strong>\n    (<code>MODULE.bazel</code>) enabled by default (<code>--enable_bzlmod\n    --noenable_workspace</code>). Legacy <code>--config=workspace</code> builds remain\n    temporarily available on Linux and macOS during the transition while</li>\n</ul>\n</li>\n</ul>"
     },
     {
@@ -57049,7 +57049,7 @@
     }
   ],
   "deployment": [],
-  "last_updated": "2026-11-25 19:55:35"
+  "last_updated": "2026-12-02 21:15:29"
 },
 {
   "name": "PYTORCH",
@@ -57104,7 +57104,7 @@
     {
       "name": "README.md",
       "url": "https://github.com/google/jax/blob/HEAD/README.md",
-      "timestamp": "2026-10-07 19:25:41",
+      "timestamp": "2026-12-02 22:34:53",
       "content": "<p>&lt;div align=&quot;center&quot;&gt;\n&lt;/img&gt;\n&lt;/div&gt;</p>\n<h1>Transformable numerical computing at scale</h1>\n<p><a href=\"#transformations\"><strong>Transformations</strong></a>\n| <a href=\"#scaling\"><strong>Scaling</strong></a>\n| <a href=\"#installation\"><strong>Install guide</strong></a>\n| <a href=\"https://docs.jax.dev/en/latest/changelog.html\"><strong>Change logs</strong></a>\n| <a href=\"https://docs.jax.dev/en/latest/\"><strong>Reference docs</strong></a></p>\n<h2>What is JAX?</h2>\n<p>JAX is a Python library for accelerator-oriented array computation and program transformation,</p>"
     },
     {
@@ -57116,12 +57116,12 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/google/jax/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-12-02 01:26:31",
+      "timestamp": "2026-12-04 04:09:18",
       "content": "<h1>Change log</h1>\n<p>Best viewed <a href=\"https://docs.jax.dev/en/latest/changelog.html\">here</a>.\nFor the changes specific to the experimental Pallas APIs,\nsee {ref}<code>pallas-changelog</code>.</p>\n<p>JAX follows Effort-based versioning; for a discussion of this and JAX&#x27;s API\ncompatibility policy, refer to {ref}<code>api-compatibility</code>. For the Python and\nNumPy version support policy, refer to {ref}<code>version-support-policy</code>.</p>\n<h2>Unreleased</h2>"
     }
   ],
   "deployment": [],
-  "last_updated": "2026-12-02 01:26:31"
+  "last_updated": "2026-12-04 04:09:18"
 },
 {
   "name": "PANDAS",
@@ -57353,8 +57353,8 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/openai/openai-python/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-12-02 02:30:23",
-      "content": "<h1>Changelog</h1>\n<h2><a href=\"https://github.com/openai/openai-python/compare/v3.62.1...v3.62.2\">3.62.2</a> (2026-12-02)</h2>\n<h3>Bug Fixes</h3>\n<ul>\n<li><strong>api:</strong> support websockets 17 in the realtime extra (<a href=\"https://github.com/openai/openai-python/issues/4359\">#4359</a>) (<a href=\"https://github.com/openai/openai-python/commit/358c61e59107a7ce7c304c12c8e7ec28a84c65e0\">358c61e</a>)</li>\n</ul>\n<h2><a href=\"https://github.com/openai/openai-python/compare/v3.62.0...v3.62.1\">3.62.1</a> (2026-12-02)</h2>"
+      "timestamp": "2026-12-03 05:34:52",
+      "content": "<h1>Changelog</h1>\n<h2><a href=\"https://github.com/openai/openai-python/compare/v3.62.2...v3.63.0\">3.63.0</a> (2026-12-03)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>api:</strong> support monthly spend limits on project API keys (<a href=\"https://github.com/openai/openai-python/issues/4366\">#4366</a>) (<a href=\"https://github.com/openai/openai-python/commit/83f5849fc7948c9fd72a16de1f55b810780554d3\">83f5849</a>)</li>\n</ul>\n<h3>Chores</h3>\n<ul>\n<li><strong>api:</strong> clarify blocking agent context compaction (<a href=\"https://github.com/openai/openai-python/issues/4361\">#4361</a>) (<a href=\"https://github.com/openai/openai-python/commit/f0ec4f94f93a110a72b8c991fd1f3155322bf957\">f0ec4f9</a>)</li>\n</ul>"
     },
     {
       "name": "LICENSE",
@@ -57364,7 +57364,7 @@
     }
   ],
   "deployment": [],
-  "last_updated": "2026-12-02 02:30:23"
+  "last_updated": "2026-12-03 05:34:52"
 },
 {
   "name": "DEEPHYPER",
