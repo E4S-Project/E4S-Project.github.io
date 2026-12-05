@@ -674,7 +674,7 @@
     {
       "name": "README.md",
       "url": "https://github.com/LLNL/STAT/blob/HEAD/README.md",
-      "timestamp": "2026-12-03 13:08:49",
+      "timestamp": "2026-12-05 00:57:49",
       "content": "<h1>STAT: Stack Trace Analysis Tool</h1>\n<p><a href=\"https://software.llnl.gov/STAT/\">Read the STAT User Guide</a></p>\n<h3>OVERVIEW</h3>\n<p>The Stack Trace Analysis Tool (STAT) is a highly scalable, lightweight tool that gathers and merges stack traces from all of the processes of a parallel application to form call graph prefix trees.</p>\n<p>STAT generates two prefix trees termed 2D-trace-space and 3D-trace-space-time. The 2D-trace-space prefix tree is a merge of a single stack trace from each task in the parallel application. The 3D-trace-space-time prefix tree is a merge of several stack traces from each task gathered over time. The latter provides insight into whether tasks are making progress or are in a hang state (livelock, deadlock, infiite loop, etc.). The call graph prefix trees also identify processes equivalence classes, processes exhibitin similar behavior with respect to their call paths. A representative task from each equivalence class can then be fed into a full-featured debugger for root cause analysis at a manageable scale.</p>"
     },
     {
@@ -730,7 +730,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-03 13:08:49"
+  "last_updated": "2026-12-05 00:57:49"
 },
 {
   "name": "ARCHER",
@@ -6485,8 +6485,8 @@
     {
       "name": "CHANGES.md",
       "url": "https://github.com/chapel-lang/chapel/blob/HEAD/CHANGES.md",
-      "timestamp": "2026-09-18 18:29:41",
-      "content": "<h1>Release Changes List</h1>\n<h1>version 2.10</h1>\n<p>released September 24, 2026</p>\n<h2>Highlights (see the sections that follow for details)</h2>\n<ul>\n<li>significantly improved support for <code>union</code> types</li>\n<li>added support for stack traces on caught and uncaught thrown errors</li>\n<li>vastly improved the use of CI/GitHub actions to support community developers</li>\n</ul>"
+      "timestamp": "2026-12-04 23:41:44",
+      "content": "<h1>Release Changes List</h1>\n<h1>version 2.11</h1>\n<p>released December 10, 2026</p>\n<h2>Highlights (see the sections that follow for details)</h2>\n<ul>\n<li>better ergonomics, generality, performance for dynamically loaded libraries</li>\n<li>support for LLVM 23 as Chapel&#x27;s back-end, as well as CUDA 13.1 and ROCm 10</li>\n<li>improved compile times, particularly for smaller programs without <code>--fast</code></li>\n</ul>"
     },
     {
       "name": "LICENSE",
@@ -6541,7 +6541,7 @@
       ]
     }
   ],
-  "last_updated": "2026-09-18 18:29:41"
+  "last_updated": "2026-12-04 23:41:44"
 },
 {
   "name": "DARSHAN",
@@ -11359,7 +11359,7 @@
     {
       "name": "README.md",
       "url": "https://github.com/ginkgo-project/ginkgo/blob/HEAD/README.md",
-      "timestamp": "2026-10-06 12:50:23",
+      "timestamp": "2026-12-04 16:16:12",
       "content": "<p>&lt;p align=&quot;center&quot;&gt;&lt;/p&gt;</p>\n<p>&lt;div align=&quot;center&quot;&gt;</p>\n<p>|||||</p>\n<p>|||||</p>\n<p>&lt;/div&gt;</p>\n<p>Ginkgo is a high-performance numerical linear algebra library for many-core systems, with a\nfocus on solution of sparse linear systems. It is implemented using modern C++\n(you will need an at least C++17 compliant compiler to build it), with GPU kernels\nimplemented for NVIDIA, AMD and Intel GPUs.</p>"
     },
     {
@@ -12204,7 +12204,7 @@
       ]
     }
   ],
-  "last_updated": "2026-10-06 12:50:23"
+  "last_updated": "2026-12-04 16:16:12"
 },
 {
   "name": "HDF5",
@@ -12235,7 +12235,7 @@
     {
       "name": "release_docs/CHANGELOG.md",
       "url": "https://github.com/HDFGroup/hdf5/blob/HEAD/release_docs/CHANGELOG.md",
-      "timestamp": "2026-12-02 19:55:56",
+      "timestamp": "2026-12-04 23:46:57",
       "content": "<p>v2.4.0 --- November X , 2026</p>\n<h1>🔺 HDF5 Changelog</h1>\n<p>All notable changes to this project will be documented in this file. This document describes the differences between this release and the previous\nHDF5 release, platforms tested, and known problems in this release.</p>\n<p>For releases prior to version 2.0.0, please see the release.txt file and for more details check the HISTORY*.txt files in the HDF5 source.</p>"
     }
   ],
@@ -14311,7 +14311,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-02 19:55:56"
+  "last_updated": "2026-12-04 23:46:57"
 },
 {
   "name": "HPCTOOLKIT",
@@ -25115,13 +25115,13 @@
     {
       "name": "README.md",
       "url": "https://gitlab.com/petsc/petsc/blob/HEAD/README.md",
-      "timestamp": "2021-11-11 08:42:06",
+      "timestamp": "2026-12-04 17:49:38",
       "content": "<h1>README</h1>\n<h3>What is this repository for?</h3>\n<p>Host the PETSc numerical library package: https://petsc.org</p>\n<h3>How do I get set up?</h3>\n<ul>\n<li>Download: https://petsc.org/release/download</li>\n<li>Install: https://petsc.org/release/install</li>\n</ul>\n<h3>Contribution guidelines</h3>\n<ul>\n<li>See the file <a href=\"./CONTRIBUTING\">CONTRIBUTING</a></li>\n</ul>\n<h3>Who do I talk to?</h3>\n<ul>\n<li>https://gitlab.com/petsc/petsc/-/issues</li>\n<li>petsc-maint@mcs.anl.gov</li>\n</ul>"
     },
     {
       "name": "LICENSE",
       "url": "https://gitlab.com/petsc/petsc/blob/HEAD/LICENSE",
-      "timestamp": "2025-01-15 15:56:17",
+      "timestamp": "2026-12-04 17:49:38",
       "content": "Copyright (c) 1991-2025, UChicago Argonne, LLC and the PETSc Developers and Contributors\nAll rights reserved.\n\nRedistribution and use in source and binary forms, with or without modification,\nare permitted provided that the following conditions are met:\n\n* Redistributions of source code must retain the above copyright notice, this\n  list of conditions and the following disclaimer.\n* Redistributions in binary form must reproduce the above copyright notice, this"
     }
   ],
@@ -26319,7 +26319,7 @@
       ]
     }
   ],
-  "last_updated": "2025-01-15 15:56:17"
+  "last_updated": "2026-12-04 17:49:38"
 },
 {
   "name": "PARALLEL-NETCDF",
@@ -57116,12 +57116,12 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/google/jax/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-12-04 04:09:18",
+      "timestamp": "2026-12-04 20:21:55",
       "content": "<h1>Change log</h1>\n<p>Best viewed <a href=\"https://docs.jax.dev/en/latest/changelog.html\">here</a>.\nFor the changes specific to the experimental Pallas APIs,\nsee {ref}<code>pallas-changelog</code>.</p>\n<p>JAX follows Effort-based versioning; for a discussion of this and JAX&#x27;s API\ncompatibility policy, refer to {ref}<code>api-compatibility</code>. For the Python and\nNumPy version support policy, refer to {ref}<code>version-support-policy</code>.</p>\n<h2>Unreleased</h2>"
     }
   ],
   "deployment": [],
-  "last_updated": "2026-12-04 04:09:18"
+  "last_updated": "2026-12-04 20:21:55"
 },
 {
   "name": "PANDAS",
@@ -57353,8 +57353,8 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/openai/openai-python/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-12-03 05:34:52",
-      "content": "<h1>Changelog</h1>\n<h2><a href=\"https://github.com/openai/openai-python/compare/v3.62.2...v3.63.0\">3.63.0</a> (2026-12-03)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>api:</strong> support monthly spend limits on project API keys (<a href=\"https://github.com/openai/openai-python/issues/4366\">#4366</a>) (<a href=\"https://github.com/openai/openai-python/commit/83f5849fc7948c9fd72a16de1f55b810780554d3\">83f5849</a>)</li>\n</ul>\n<h3>Chores</h3>\n<ul>\n<li><strong>api:</strong> clarify blocking agent context compaction (<a href=\"https://github.com/openai/openai-python/issues/4361\">#4361</a>) (<a href=\"https://github.com/openai/openai-python/commit/f0ec4f94f93a110a72b8c991fd1f3155322bf957\">f0ec4f9</a>)</li>\n</ul>"
+      "timestamp": "2026-12-05 02:59:13",
+      "content": "<h1>Changelog</h1>\n<h2><a href=\"https://github.com/openai/openai-python/compare/v3.63.0...v3.64.0\">3.64.0</a> (2026-12-05)</h2>\n<h3>⚠ BREAKING CHANGES</h3>\n<ul>\n<li><strong>api:</strong> Type checkers can flag direct <code>provider.region</code> access even for bucket-only callers. At runtime, reading it on a custom endpoint raises <code>AttributeError</code>. Check <code>provider.type != &amp;quot;custom_endpoint&amp;quot;</code> first. (<a href=\"https://github.com/openai/openai-python/issues/4374\">#4374</a>)</li>\n</ul>"
     },
     {
       "name": "LICENSE",
@@ -57364,7 +57364,7 @@
     }
   ],
   "deployment": [],
-  "last_updated": "2026-12-03 05:34:52"
+  "last_updated": "2026-12-05 02:59:13"
 },
 {
   "name": "DEEPHYPER",
