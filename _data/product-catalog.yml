@@ -24713,7 +24713,7 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/ICLDisco/parsec/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-12-03 01:12:05",
+      "timestamp": "2026-12-05 05:47:39",
       "content": "<p>This file contains the main features as well as overviews of specific\nchanges to this project (since v1.1.0).</p>\n<p>The format is based on <a href=\"https://keepachangelog.com/en/1.0.0/\">Keep a Changelog</a>,\nand this project adheres to <a href=\"https://semver.org/spec/v2.0.0.html\">Semantic Versioning</a>.</p>\n<h2>Unreleased</h2>\n<h3>Added</h3>\n<ul>\n<li>DTD: <code>PARSEC_ATOMIC_WRITE</code>, an access type with INOUT semantics towards the\n   accesses before and after it, but that does not order consecutive</li>\n</ul>"
     },
     {
@@ -25096,7 +25096,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-03 01:12:05"
+  "last_updated": "2026-12-05 05:47:39"
 },
 {
   "name": "PETSC",
@@ -32478,8 +32478,8 @@
     {
       "name": "README.md",
       "url": "https://github.com/xiaoyeli/superlu_dist/blob/HEAD/README.md",
-      "timestamp": "2026-11-12 23:59:24",
-      "content": "<h1>SuperLU_DIST (version 9.3.0)</h1>\n<p><a href=\"http://my.cdash.org/index.php?project=superlu_dist\">Nightly tests</a></p>\n<p>SuperLU_DIST contains a set of subroutines to solve a sparse linear system\nA*X=B. It uses Gaussian elimination with static pivoting (GESP).\nStatic pivoting is a technique that combines the numerical stability of\npartial pivoting with the scalability of Cholesky (no pivoting),\nto run accurately and efficiently on large numbers of processors.</p>"
+      "timestamp": "2026-12-05 21:32:00",
+      "content": "<h1>SuperLU_DIST (version 9.4.0)</h1>\n<p><a href=\"http://my.cdash.org/index.php?project=superlu_dist\">Nightly tests</a></p>\n<p>SuperLU_DIST contains a set of subroutines to solve a sparse linear system\nA*X=B. It uses Gaussian elimination with static pivoting (GESP).\nStatic pivoting is a technique that combines the numerical stability of\npartial pivoting with the scalability of Cholesky (no pivoting),\nto run accurately and efficiently on large numbers of processors.</p>"
     },
     {
       "name": "License.txt",
@@ -33126,7 +33126,7 @@
       ]
     }
   ],
-  "last_updated": "2026-11-12 23:59:24"
+  "last_updated": "2026-12-05 21:32:00"
 },
 {
   "name": "SWIG",
@@ -55861,7 +55861,7 @@
     {
       "name": "README.md",
       "url": "https://github.com/plumed/plumed2/blob/HEAD/README.md",
-      "timestamp": "2026-12-03 12:37:52",
+      "timestamp": "2026-12-05 08:19:45",
       "content": "<h2>Branches and releases</h2>\n<p>Several branches and tags are stored on the git repository.</p>\n<p>Branches named <code>v2.X</code> correspond to release branches.</p>\n<p>Master branch may contain non tested features and is not expected to be used by non-developers.\nIt typically contains features that will be available on the next release.</p>\n<p>Tags named <code>v2.XbY</code> correspond to beta releases, use it with care.\nTags named <code>v2.X.Y</code> correspond to official releases, use the latest available.</p>"
     },
     {
@@ -56127,7 +56127,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-03 12:37:52"
+  "last_updated": "2026-12-05 08:19:45"
 },
 {
   "name": "METALL",
@@ -57353,8 +57353,8 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/openai/openai-python/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-12-05 02:59:13",
-      "content": "<h1>Changelog</h1>\n<h2><a href=\"https://github.com/openai/openai-python/compare/v3.63.0...v3.64.0\">3.64.0</a> (2026-12-05)</h2>\n<h3>⚠ BREAKING CHANGES</h3>\n<ul>\n<li><strong>api:</strong> Type checkers can flag direct <code>provider.region</code> access even for bucket-only callers. At runtime, reading it on a custom endpoint raises <code>AttributeError</code>. Check <code>provider.type != &amp;quot;custom_endpoint&amp;quot;</code> first. (<a href=\"https://github.com/openai/openai-python/issues/4374\">#4374</a>)</li>\n</ul>"
+      "timestamp": "2026-12-05 04:14:15",
+      "content": "<h1>Changelog</h1>\n<h2><a href=\"https://github.com/openai/openai-python/compare/v3.64.0...v3.65.0\">3.65.0</a> (2026-12-05)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>api:</strong> group Completions usage and costs by completion window (<a href=\"https://github.com/openai/openai-python/issues/4376\">#4376</a>) (<a href=\"https://github.com/openai/openai-python/commit/0a8da2d33b9139793c8b542f2034becacdc53deb\">0a8da2d</a>)</li>\n</ul>\n<h2><a href=\"https://github.com/openai/openai-python/compare/v3.63.0...v3.64.0\">3.64.0</a> (2026-12-05)</h2>"
     },
     {
       "name": "LICENSE",
@@ -57364,7 +57364,7 @@
     }
   ],
   "deployment": [],
-  "last_updated": "2026-12-05 02:59:13"
+  "last_updated": "2026-12-05 04:14:15"
 },
 {
   "name": "DEEPHYPER",
