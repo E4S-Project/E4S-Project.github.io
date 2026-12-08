@@ -42418,7 +42418,7 @@
     {
       "name": "README.md",
       "url": "https://github.com/LLNL/conduit/blob/HEAD/README.md",
-      "timestamp": "2020-11-03 00:53:53",
+      "timestamp": "2026-12-08 02:39:04",
       "content": "<h1>Conduit</h1>\n<p><strong>Conduit: Simplified Data Exchange for HPC Simulations</strong></p>\n<p>Conduit is an open source project from Lawrence Livermore National Laboratory that provides an intuitive model for describing hierarchical scientific data in C++, C, Fortran, and Python. It is used for data coupling between packages in-core, serialization, and I/O tasks.</p>\n<h1>Documentation</h1>\n<p>To get started building and using Conduit, check out the full documentation:</p>"
     },
     {
@@ -43232,7 +43232,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-02 17:56:27"
+  "last_updated": "2026-12-08 02:39:04"
 },
 {
   "name": "QUO",
@@ -52308,7 +52308,7 @@
     {
       "name": "RELEASE-NOTES.md",
       "url": "https://github.com/LLNL/axom/blob/HEAD/RELEASE-NOTES.md",
-      "timestamp": "2026-12-02 20:18:14",
+      "timestamp": "2026-12-04 19:26:10",
       "content": "<h1>Axom Software Release Notes</h1>\n<p>Notes describing significant changes in each Axom release are documented in this file.</p>\n<p>The format of this file is based on <a href=\"http://keepachangelog.com/en/1.0.0/\">Keep a Changelog</a>.</p>\n<p>The Axom project release numbers follow <a href=\"http://semver.org/spec/v2.0.0.html\">Semantic Versioning</a>.</p>\n<h2>[Unreleased] - Release date yyyy-mm-dd</h2>\n<h3>Added</h3>\n<ul>\n<li>Axom&#x27;s host execution-space default allocator is now a configure-time policy. The default policy is malloc, regardless</li>\n</ul>"
     },
     {
@@ -52610,7 +52610,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-02 20:18:14"
+  "last_updated": "2026-12-04 19:26:10"
 },
 {
   "name": "BRICKS",
@@ -57347,14 +57347,14 @@
     {
       "name": "README.md",
       "url": "https://github.com/openai/openai-python/blob/HEAD/README.md",
-      "timestamp": "2026-12-01 18:04:45",
+      "timestamp": "2026-12-07 19:54:23",
       "content": "<h1>OpenAI Python API library</h1>\n<p><a href=\"https://pypi.org/project/openai/\">)</a></p>\n<p>The OpenAI Python library provides convenient access to the OpenAI REST API from any Python 3.10+\napplication. The library includes type definitions for all request params and response fields,\nand offers both synchronous and asynchronous clients powered by <a href=\"https://httpx2.pydantic.dev/\">HTTPX2</a>.</p>\n<p>It is generated from our <a href=\"https://github.com/openai/openai-openapi\">OpenAPI specification</a>.</p>"
     },
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/openai/openai-python/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-12-05 04:14:15",
-      "content": "<h1>Changelog</h1>\n<h2><a href=\"https://github.com/openai/openai-python/compare/v3.64.0...v3.65.0\">3.65.0</a> (2026-12-05)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>api:</strong> group Completions usage and costs by completion window (<a href=\"https://github.com/openai/openai-python/issues/4376\">#4376</a>) (<a href=\"https://github.com/openai/openai-python/commit/0a8da2d33b9139793c8b542f2034becacdc53deb\">0a8da2d</a>)</li>\n</ul>\n<h2><a href=\"https://github.com/openai/openai-python/compare/v3.63.0...v3.64.0\">3.64.0</a> (2026-12-05)</h2>"
+      "timestamp": "2026-12-07 20:04:00",
+      "content": "<h1>Changelog</h1>\n<h2>Unreleased (next minor)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>websockets:</strong> Opt in to SDK errors on connect with <code>websocket_connection_options={&amp;quot;use_sdk_errors&amp;quot;: True}</code> (default in v4) (<a href=\"https://github.com/openai/openai-python/issues/4384\">#4384</a>).</li>\n</ul>\n<h2><a href=\"https://github.com/openai/openai-python/compare/v3.65.0...v3.66.0\">3.66.0</a> (2026-12-07)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>api:</strong> add moderation options to image edits (<a href=\"https://github.com/openai/openai-python/issues/4380\">#4380</a>) (<a href=\"https://github.com/openai/openai-python/commit/22bb48120f0835d23f049e198f95dcb29d982c2f\">22bb481</a>)</li>\n</ul>"
     },
     {
       "name": "LICENSE",
@@ -57364,7 +57364,7 @@
     }
   ],
   "deployment": [],
-  "last_updated": "2026-12-05 04:14:15"
+  "last_updated": "2026-12-07 20:04:00"
 },
 {
   "name": "DEEPHYPER",
