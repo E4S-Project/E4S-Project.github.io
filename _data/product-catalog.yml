@@ -33175,8 +33175,8 @@
     {
       "name": "CHANGES.current",
       "url": "https://github.com/swig/swig/blob/HEAD/CHANGES.current",
-      "timestamp": "2026-11-26 17:08:22",
-      "content": "Below are the changes for the current release.\nSee the CHANGES file for changes in older releases.\nSee the RELEASENOTES file for a summary of changes in each release.\nIssue # numbers mentioned below can be found on Github. For more details, add\nthe issue number to the end of the URL: https://github.com/swig/swig/issues/\n\nVersion 4.6.0 (in progress)\n===========================\n\n2026-11-26: wsfulton"
+      "timestamp": "2026-12-08 19:41:53",
+      "content": "Below are the changes for the current release.\nSee the CHANGES file for changes in older releases.\nSee the RELEASENOTES file for a summary of changes in each release.\nIssue # numbers mentioned below can be found on Github. For more details, add\nthe issue number to the end of the URL: https://github.com/swig/swig/issues/\n\nVersion 4.6.0 (in progress)\n===========================\n\n2026-12-08: benmwebb"
     },
     {
       "name": "LICENSE",
@@ -34128,7 +34128,7 @@
       ]
     }
   ],
-  "last_updated": "2026-11-26 17:08:22"
+  "last_updated": "2026-12-08 19:41:53"
 },
 {
   "name": "SYCLPARALLELSTL",
@@ -57116,12 +57116,12 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/google/jax/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-12-04 20:21:55",
+      "timestamp": "2026-12-08 19:53:43",
       "content": "<h1>Change log</h1>\n<p>Best viewed <a href=\"https://docs.jax.dev/en/latest/changelog.html\">here</a>.\nFor the changes specific to the experimental Pallas APIs,\nsee {ref}<code>pallas-changelog</code>.</p>\n<p>JAX follows Effort-based versioning; for a discussion of this and JAX&#x27;s API\ncompatibility policy, refer to {ref}<code>api-compatibility</code>. For the Python and\nNumPy version support policy, refer to {ref}<code>version-support-policy</code>.</p>\n<h2>Unreleased</h2>"
     }
   ],
   "deployment": [],
-  "last_updated": "2026-12-04 20:21:55"
+  "last_updated": "2026-12-08 19:53:43"
 },
 {
   "name": "PANDAS",
@@ -57250,7 +57250,7 @@
     {
       "name": "README.md",
       "url": "https://github.com/opencv/opencv/blob/HEAD/README.md",
-      "timestamp": "2026-12-02 11:29:10",
+      "timestamp": "2026-12-08 15:17:00",
       "content": "<h2>OpenCV: Open Source Computer Vision Library</h2>\n<h3>Resources</h3>\n<ul>\n<li>Homepage: &lt;https://opencv.org&gt;</li>\n<li>Courses: &lt;https://opencv.org/courses&gt;</li>\n<li>Docs: &lt;https://docs.opencv.org/5.x/&gt;</li>\n<li>Q&amp;A forum: &lt;https://forum.opencv.org&gt;</li>\n<li>previous forum (read only): &lt;http://answers.opencv.org&gt;</li>\n<li>Issue tracking: &lt;https://github.com/opencv/opencv/issues&gt;</li>\n<li>Additional OpenCV functionality: &lt;https://github.com/opencv/opencv_contrib&gt;</li>\n</ul>"
     },
     {
@@ -57267,7 +57267,7 @@
     }
   ],
   "deployment": [],
-  "last_updated": "2026-12-02 11:29:10"
+  "last_updated": "2026-12-08 15:17:00"
 },
 {
   "name": "HOROVOD",
