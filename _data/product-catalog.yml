@@ -12235,7 +12235,7 @@
     {
       "name": "release_docs/CHANGELOG.md",
       "url": "https://github.com/HDFGroup/hdf5/blob/HEAD/release_docs/CHANGELOG.md",
-      "timestamp": "2026-12-04 23:46:57",
+      "timestamp": "2026-12-09 17:06:31",
       "content": "<p>v2.4.0 --- November X , 2026</p>\n<h1>🔺 HDF5 Changelog</h1>\n<p>All notable changes to this project will be documented in this file. This document describes the differences between this release and the previous\nHDF5 release, platforms tested, and known problems in this release.</p>\n<p>For releases prior to version 2.0.0, please see the release.txt file and for more details check the HISTORY*.txt files in the HDF5 source.</p>"
     }
   ],
@@ -14311,7 +14311,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-04 23:46:57"
+  "last_updated": "2026-12-09 17:06:31"
 },
 {
   "name": "HPCTOOLKIT",
@@ -18875,8 +18875,8 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/kokkos/kokkos-kernels/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-11-13 18:32:01",
-      "content": "<h1>Change Log</h1>\n<h2><a href=\"https://github.com/kokkos/kokkos-kernels/tree/5.3.0\">5.3.0</a></h2>\n<p><a href=\"https://github.com/kokkos/kokkos-kernels/compare/5.2.2...5.3.0\">Full Changelog</a></p>\n<h3>New Features</h3>\n<h4>Batched updates</h4>\n<ul>\n<li>Add genuine linf norm <a href=\"https://github.com/kokkos/kokkos-kernels/pull/3217\">#3217</a></li>\n<li>Add genuine l1 norm <a href=\"https://github.com/kokkos/kokkos-kernels/pull/3150\">#3150</a></li>\n<li>Implement batched spr <a href=\"https://github.com/kokkos/kokkos-kernels/pull/3282\">#3282</a></li>\n</ul>"
+      "timestamp": "2026-12-09 20:04:14",
+      "content": "<h1>Change Log</h1>\n<h2><a href=\"https://github.com/kokkos/kokkos-kernels/tree/5.3.1\">5.3.1</a></h2>\n<p><a href=\"https://github.com/kokkos/kokkos-kernels/compare/5.3.0...5.3.1\">Full Changelog</a></p>\n<h3>Bug Fixes</h3>\n<ul>\n<li>Use &quot;GPU independent threads&quot; codepaths on SYCL <a href=\"https://github.com/kokkos/kokkos-kernels/pull/3410\">#3410</a></li>\n<li>Benchmarks: fix CUDA 13 removed cudaDeviceProp clock fields <a href=\"https://github.com/kokkos/kokkos-kernels/pull/3409\">#3409</a></li>\n</ul>"
     },
     {
       "name": "LICENSE",
@@ -19857,7 +19857,7 @@
       ]
     }
   ],
-  "last_updated": "2026-11-13 18:32:01"
+  "last_updated": "2026-12-09 20:04:14"
 },
 {
   "name": "MAGMA",
@@ -24713,7 +24713,7 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/ICLDisco/parsec/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-12-05 05:47:39",
+      "timestamp": "2026-12-08 06:37:33",
       "content": "<p>This file contains the main features as well as overviews of specific\nchanges to this project (since v1.1.0).</p>\n<p>The format is based on <a href=\"https://keepachangelog.com/en/1.0.0/\">Keep a Changelog</a>,\nand this project adheres to <a href=\"https://semver.org/spec/v2.0.0.html\">Semantic Versioning</a>.</p>\n<h2>Unreleased</h2>\n<h3>Added</h3>\n<ul>\n<li>DTD: <code>PARSEC_ATOMIC_WRITE</code>, an access type with INOUT semantics towards the\n   accesses before and after it, but that does not order consecutive</li>\n</ul>"
     },
     {
@@ -25096,7 +25096,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-05 05:47:39"
+  "last_updated": "2026-12-08 06:37:33"
 },
 {
   "name": "PETSC",
@@ -41623,7 +41623,7 @@
     {
       "name": "README.md",
       "url": "https://github.com/LLNL/zfp/blob/HEAD/README.md",
-      "timestamp": "2026-12-03 04:27:08",
+      "timestamp": "2026-12-09 02:20:03",
       "content": "<h1>ZFP</h1>\n<p>zfp is a compressed format for representing multidimensional floating-point\nand integer arrays.  zfp provides compressed-array classes that support high\nthroughput read and write random access to individual array elements.  zfp\nalso supports serial and parallel (OpenMP and CUDA) compression of whole\narrays, e.g., for applications that read and write large data sets to and\nfrom disk.</p>\n<p>zfp uses lossy but optionally error-bounded compression to achieve high</p>"
     },
     {
@@ -42399,7 +42399,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-03 22:00:27"
+  "last_updated": "2026-12-09 02:20:03"
 },
 {
   "name": "CONDUIT",
@@ -50913,8 +50913,8 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://gitlab.com/slepc/slepc/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-11-26 20:15:37",
-      "content": "<h1>Changelog of SLEPc versions</h1>\n<h2>[unreleased]</h2>\n<h3>Added</h3>\n<ul>\n<li><code>MFN</code>: new solver <code>MFNCRAM</code> that implements the Chebyshev Rational Approximation\n  Method for the matrix exponential, intended for matrices whose spectrum lies on\n  or near the negative real axis. Currently requires complex scalars.</li>\n</ul>\n<h3>Deprecated</h3>\n<ul>\n<li><code>RGCanUseConjugates()</code> is deprecated, use <code>RGCheckSymmetricContour()</code> instead.</li>\n</ul>\n<h2>[3.26] - 2026-09-29</h2>"
+      "timestamp": "2026-12-09 11:15:06",
+      "content": "<h1>Changelog of SLEPc versions</h1>\n<h2>[unreleased]</h2>\n<h3>Added</h3>\n<ul>\n<li><code>MFN</code>: new solver <code>MFNCRAM</code> that implements the Chebyshev Rational Approximation\n  Method for the matrix exponential, intended for matrices whose spectrum lies on\n  or near the negative real axis. Currently requires complex scalars.</li>\n<li><code>EPS</code>: grid sequencing, see <code>EPSSetGridSequence()</code>. The eigenproblem is solved on a\n  <code>DM</code> set with <code>EPSSetDM()</code>, then on refined grids with matrices created by the</li>\n</ul>"
     },
     {
       "name": "CONTRIBUTING.md",
@@ -51595,7 +51595,7 @@
       ]
     }
   ],
-  "last_updated": "2026-11-26 20:15:37"
+  "last_updated": "2026-12-09 11:15:06"
 },
 {
   "name": "SWIFT-T",
@@ -52308,7 +52308,7 @@
     {
       "name": "RELEASE-NOTES.md",
       "url": "https://github.com/LLNL/axom/blob/HEAD/RELEASE-NOTES.md",
-      "timestamp": "2026-12-04 19:26:10",
+      "timestamp": "2026-12-07 18:40:18",
       "content": "<h1>Axom Software Release Notes</h1>\n<p>Notes describing significant changes in each Axom release are documented in this file.</p>\n<p>The format of this file is based on <a href=\"http://keepachangelog.com/en/1.0.0/\">Keep a Changelog</a>.</p>\n<p>The Axom project release numbers follow <a href=\"http://semver.org/spec/v2.0.0.html\">Semantic Versioning</a>.</p>\n<h2>[Unreleased] - Release date yyyy-mm-dd</h2>\n<h3>Added</h3>\n<ul>\n<li>Axom&#x27;s host execution-space default allocator is now a configure-time policy. The default policy is malloc, regardless</li>\n</ul>"
     },
     {
@@ -52610,7 +52610,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-04 19:26:10"
+  "last_updated": "2026-12-07 18:40:18"
 },
 {
   "name": "BRICKS",
@@ -55867,8 +55867,8 @@
     {
       "name": "VERSION.txt",
       "url": "https://github.com/plumed/plumed2/blob/HEAD/VERSION.txt",
-      "timestamp": "2024-09-03 15:37:06",
-      "content": "# Should be in the form\n# major.minor+whatever\n# Typically, 2.X.Y where Y is the patch number\n# On git repo, we can use 2.X.Y-dev, then remove the &quot;dev&quot; upon release\n# (this is same as gromacs)\n# Notice that &quot;plumed info --version&quot; will return only 2.X\n# and &quot;plumed info --long-version&quot; will return the full string\n2.11.0-dev\n"
+      "timestamp": "2026-12-09 14:56:36",
+      "content": "# Should be in the form\n# major.minor+whatever\n# Typically, 2.X.Y where Y is the patch number\n# On git repo, we can use 2.X.Y-dev, then remove the &quot;dev&quot; upon release\n# (this is same as gromacs)\n# Notice that &quot;plumed info --version&quot; will return only 2.X\n# and &quot;plumed info --long-version&quot; will return the full string\n2.12.0-dev\n"
     },
     {
       "name": "COPYING.LESSER",
@@ -56127,7 +56127,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-05 08:19:45"
+  "last_updated": "2026-12-09 14:56:36"
 },
 {
   "name": "METALL",
@@ -57038,7 +57038,7 @@
     {
       "name": "RELEASE.md",
       "url": "https://github.com/tensorflow/tensorflow/blob/HEAD/RELEASE.md",
-      "timestamp": "2026-12-02 21:15:29",
+      "timestamp": "2026-12-09 23:30:16",
       "content": "<h1>Release 2.23.0</h1>\n<h2>TensorFlow</h2>\n<p>&lt;INSERT SMALL BLURB ABOUT RELEASE FOCUS AREA AND POTENTIAL TOOLCHAIN CHANGES&gt;</p>\n<h3>Breaking Changes</h3>\n<ul>\n<li><strong>Build System</strong>:<ul>\n<li>TensorFlow now requires Bazel <strong>8.8.2</strong> and builds with <strong>Bzlmod</strong>\n    (<code>MODULE.bazel</code>) enabled by default (<code>--enable_bzlmod\n    --noenable_workspace</code>). Legacy <code>--config=workspace</code> builds remain\n    temporarily available on Linux and macOS during the transition while</li>\n</ul>\n</li>\n</ul>"
     },
     {
@@ -57049,7 +57049,7 @@
     }
   ],
   "deployment": [],
-  "last_updated": "2026-12-02 21:15:29"
+  "last_updated": "2026-12-09 23:30:16"
 },
 {
   "name": "PYTORCH",
@@ -57116,12 +57116,12 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/google/jax/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-12-08 19:53:43",
+      "timestamp": "2026-12-10 03:01:39",
       "content": "<h1>Change log</h1>\n<p>Best viewed <a href=\"https://docs.jax.dev/en/latest/changelog.html\">here</a>.\nFor the changes specific to the experimental Pallas APIs,\nsee {ref}<code>pallas-changelog</code>.</p>\n<p>JAX follows Effort-based versioning; for a discussion of this and JAX&#x27;s API\ncompatibility policy, refer to {ref}<code>api-compatibility</code>. For the Python and\nNumPy version support policy, refer to {ref}<code>version-support-policy</code>.</p>\n<h2>Unreleased</h2>"
     }
   ],
   "deployment": [],
-  "last_updated": "2026-12-08 19:53:43"
+  "last_updated": "2026-12-10 03:01:39"
 },
 {
   "name": "PANDAS",
@@ -58023,7 +58023,7 @@
     {
       "name": "README.md",
       "url": "https://github.com/NVIDIA/bionemo-framework/blob/HEAD/README.md",
-      "timestamp": "2026-10-06 18:51:57",
+      "timestamp": "2026-12-09 15:04:27",
       "content": "<h1>BioNeMo Recipes</h1>\n<p>BioNeMo Recipes provides an easy path for the biological foundation model training community to scale up transformer-based models efficiently. Rather than offering a batteries-included training framework, BioNeMo Recipes provide <strong>model checkpoints</strong> with TransformerEngine (TE) layers and <strong>training recipes</strong> that demonstrate how to achieve maximum throughput with popular open-source frameworks and fully sharded data parallel (FSDP) scale-out.</p>"
     },
     {
@@ -58034,7 +58034,7 @@
     }
   ],
   "deployment": [],
-  "last_updated": "2026-10-06 18:51:57"
+  "last_updated": "2026-12-09 15:04:27"
 },
 {
   "name": "NEMO",
