@@ -11359,8 +11359,8 @@
     {
       "name": "README.md",
       "url": "https://github.com/ginkgo-project/ginkgo/blob/HEAD/README.md",
-      "timestamp": "2026-12-04 16:16:12",
-      "content": "<p>&lt;p align=&quot;center&quot;&gt;&lt;/p&gt;</p>\n<p>&lt;div align=&quot;center&quot;&gt;</p>\n<p>|||||</p>\n<p>|||||</p>\n<p>&lt;/div&gt;</p>\n<p>Ginkgo is a high-performance numerical linear algebra library for many-core systems, with a\nfocus on solution of sparse linear systems. It is implemented using modern C++\n(you will need an at least C++17 compliant compiler to build it), with GPU kernels\nimplemented for NVIDIA, AMD and Intel GPUs.</p>"
+      "timestamp": "2026-12-09 15:42:54",
+      "content": "<p>&lt;p align=&quot;center&quot;&gt;&lt;/p&gt;</p>\n<p>&lt;div align=&quot;center&quot;&gt;</p>\n<p>|||||</p>\n<p>|||||</p>\n<p>&lt;/div&gt;</p>\n<p>Ginkgo is a high-performance numerical linear algebra library for many-core\nsystems, with a focus on solving sparse linear systems. It is written in C++17,\nand the same code runs on CPUs and on NVIDIA, AMD and Intel GPUs.</p>\n<hr />\n<p><strong><a href=\"#what-ginkgo-provides\">What Ginkgo provides</a></strong> |\n<strong><a href=\"#architecture\">Architecture</a></strong> |</p>"
     },
     {
       "name": "CHANGELOG.md",
@@ -12204,7 +12204,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-04 16:16:12"
+  "last_updated": "2026-12-09 15:42:54"
 },
 {
   "name": "HDF5",
@@ -21731,7 +21731,7 @@
     {
       "name": "README.md",
       "url": "https://github.com/pmodels/mpich/blob/HEAD/README.md",
-      "timestamp": "2026-12-03 16:29:25",
+      "timestamp": "2026-12-10 18:44:00",
       "content": "<h1>MPICH</h1>\n<p>MPICH is a high-performance and widely portable implementation of the Message Passing Interface (MPI) standard from the Argonne National Laboratory. This implementation provides all MPI functions and features required by the standard with comprehensive support for parallel computing applications.</p>\n<p>MPICH is widely adopted by multiple vendor partners including Intel, Hewlett Packard Enterprise (HPE), ParTec, Ohio State University (X-ScaleSolutions), and has been deployed on many Top 500 HPC systems.</p>"
     },
     {
@@ -21865,7 +21865,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-03 16:34:16"
+  "last_updated": "2026-12-10 18:44:00"
 },
 {
   "name": "OPENMPI",
@@ -52255,8 +52255,8 @@
     {
       "name": "RELEASE.txt",
       "url": "https://github.com/hpc-io/h5bench/blob/HEAD/RELEASE.txt",
-      "timestamp": "2023-08-30 16:37:20",
-      "content": "h5bench version 1.4\n===================\n\nINTRODUCTION\n============\n\nh5bench is a suite of parallel I/O benchmarks or kernels representing\nI/O patterns that are commonly used in HDF5 applications on high\nperformance computing systems.  h5bench measures I/O performance from\nvarious aspects, including the I/O overhead, observed I/O rate, etc.\n\nYou can access the full documentation at:\n\n     https://h5bench.readthedocs.io"
+      "timestamp": "2026-12-10 21:49:06",
+      "content": "h5bench version 1.6\n===================\n\nINTRODUCTION\n============\n\nh5bench is a suite of parallel I/O benchmarks or kernels representing\nI/O patterns that are commonly used in HDF5 applications on high\nperformance computing systems.  h5bench measures I/O performance from\nvarious aspects, including the I/O overhead, observed I/O rate, etc.\n\nYou can access the full documentation at:\n\n     https://h5bench.readthedocs.io"
     },
     {
       "name": "license.txt",
@@ -52283,7 +52283,7 @@
       ]
     }
   ],
-  "last_updated": "2023-08-30 16:37:20"
+  "last_updated": "2026-12-10 21:49:06"
 },
 {
   "name": "AXOM",
@@ -57068,7 +57068,7 @@
     {
       "name": "README.md",
       "url": "https://github.com/pytorch/pytorch/blob/HEAD/README.md",
-      "timestamp": "2026-11-09 15:59:25",
+      "timestamp": "2026-12-11 02:26:29",
       "content": "<p>&lt;picture&gt;\n  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://github.com/pytorch/pytorch/raw/main/docs/source/_static/img/pytorch-logo-light.png&quot; /&gt;\n  &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;https://github.com/pytorch/pytorch/raw/main/docs/source/_static/img/pytorch-logo-dark.png&quot; /&gt;</p>\n<p>&lt;/picture&gt;</p>\n<hr />"
     },
     {
@@ -57085,7 +57085,7 @@
     }
   ],
   "deployment": [],
-  "last_updated": "2026-11-11 09:06:39"
+  "last_updated": "2026-12-11 02:26:29"
 },
 {
   "name": "JAX",
@@ -57116,12 +57116,12 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/google/jax/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-12-10 03:01:39",
+      "timestamp": "2026-12-10 15:37:41",
       "content": "<h1>Change log</h1>\n<p>Best viewed <a href=\"https://docs.jax.dev/en/latest/changelog.html\">here</a>.\nFor the changes specific to the experimental Pallas APIs,\nsee {ref}<code>pallas-changelog</code>.</p>\n<p>JAX follows Effort-based versioning; for a discussion of this and JAX&#x27;s API\ncompatibility policy, refer to {ref}<code>api-compatibility</code>. For the Python and\nNumPy version support policy, refer to {ref}<code>version-support-policy</code>.</p>\n<h2>Unreleased</h2>"
     }
   ],
   "deployment": [],
-  "last_updated": "2026-12-10 03:01:39"
+  "last_updated": "2026-12-10 15:37:41"
 },
 {
   "name": "PANDAS",
