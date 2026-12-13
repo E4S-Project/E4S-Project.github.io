@@ -33175,8 +33175,8 @@
     {
       "name": "CHANGES.current",
       "url": "https://github.com/swig/swig/blob/HEAD/CHANGES.current",
-      "timestamp": "2026-12-11 19:41:33",
-      "content": "Below are the changes for the current release.\nSee the CHANGES file for changes in older releases.\nSee the RELEASENOTES file for a summary of changes in each release.\nIssue # numbers mentioned below can be found on Github. For more details, add\nthe issue number to the end of the URL: https://github.com/swig/swig/issues/\n\nVersion 4.6.0 (in progress)\n===========================\n\n2026-12-08: wsfulton"
+      "timestamp": "2026-12-12 16:31:08",
+      "content": "Below are the changes for the current release.\nSee the CHANGES file for changes in older releases.\nSee the RELEASENOTES file for a summary of changes in each release.\nIssue # numbers mentioned below can be found on Github. For more details, add\nthe issue number to the end of the URL: https://github.com/swig/swig/issues/\n\nVersion 4.6.0 (in progress)\n===========================\n\n2026-12-12: jschueller, wsfulton"
     },
     {
       "name": "LICENSE",
@@ -34128,7 +34128,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-11 19:41:33"
+  "last_updated": "2026-12-12 16:31:08"
 },
 {
   "name": "SYCLPARALLELSTL",
@@ -57347,14 +57347,14 @@
     {
       "name": "README.md",
       "url": "https://github.com/openai/openai-python/blob/HEAD/README.md",
-      "timestamp": "2026-12-11 19:27:25",
+      "timestamp": "2026-12-12 19:05:04",
       "content": "<h1>OpenAI Python API library</h1>\n<p><a href=\"https://pypi.org/project/openai/\">)</a></p>\n<p>The OpenAI Python library provides convenient access to the OpenAI REST API from any Python 3.10+\napplication. The library includes type definitions for all request params and response fields,\nand offers both synchronous and asynchronous clients powered by <a href=\"https://httpx2.pydantic.dev/\">HTTPX2</a>.</p>\n<p>It is generated from our <a href=\"https://github.com/openai/openai-openapi\">OpenAPI specification</a>.</p>"
     },
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/openai/openai-python/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-12-11 19:39:55",
-      "content": "<h1>Changelog</h1>\n<h2>Unreleased (next minor)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>websockets:</strong> Opt in to SDK errors on connect with <code>websocket_connection_options={&amp;quot;use_sdk_errors&amp;quot;: True}</code> (default in v4) (<a href=\"https://github.com/openai/openai-python/issues/4384\">#4384</a>).</li>\n</ul>\n<h2><a href=\"https://github.com/openai/openai-python/compare/v3.66.0...v3.67.0\">3.67.0</a> (2026-12-11)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>api:</strong> add GPT-6.3 Astra to Responses and Chat Completions (<a href=\"https://github.com/openai/openai-python/commit/ecdc740dbc468a3e85192e12d1655c3fa1aa3789\">ecdc740</a>)</li>\n</ul>"
+      "timestamp": "2026-12-12 04:21:54",
+      "content": "<h1>Changelog</h1>\n<h2>Unreleased (next minor)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>websockets:</strong> Opt in to SDK errors on connect with <code>websocket_connection_options={&amp;quot;use_sdk_errors&amp;quot;: True}</code> (default in v4) (<a href=\"https://github.com/openai/openai-python/issues/4384\">#4384</a>).</li>\n</ul>\n<h2><a href=\"https://github.com/openai/openai-python/compare/v3.67.0...v3.68.0\">3.68.0</a> (2026-12-12)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>api:</strong> support agent session expiration (<a href=\"https://github.com/openai/openai-python/issues/4401\">#4401</a>) (<a href=\"https://github.com/openai/openai-python/commit/2be378765ab856018b10d3171f10012f5c9fd853\">2be3787</a>)</li>\n</ul>"
     },
     {
       "name": "LICENSE",
@@ -57364,7 +57364,7 @@
     }
   ],
   "deployment": [],
-  "last_updated": "2026-12-11 19:39:55"
+  "last_updated": "2026-12-12 19:05:04"
 },
 {
   "name": "DEEPHYPER",
