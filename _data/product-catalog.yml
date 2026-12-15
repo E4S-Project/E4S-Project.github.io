@@ -4736,7 +4736,7 @@
     {
       "name": "README.rst",
       "url": "https://github.com/lanl/BEE/blob/HEAD/README.rst",
-      "timestamp": "2026-10-20 17:02:58",
+      "timestamp": "2026-12-14 21:58:44",
       "content": "BEE: Build and Execution Environment\n************************************\n\nCoverage in Develop\n\nCoverage in Main\n\nBEE is a workflow orchestration system designed to build containerized HPC applications and orchestrate workflows across HPC and cloud systems. BEE has adopted the Common Workflow Language (`CWL &lt;https://www.commonwl.org/&gt;`_) for specifying workflows. Complex scientific workflows specified by CWL are managed and visualized through a graph database, giving the user the ability to monitor the state of each task in the workflow. BEE runs jobs using the workload scheduler (i.e. Slurm or Flux) on the HPC system that tasks are specified to run on."
     },
     {
@@ -4747,7 +4747,7 @@
     }
   ],
   "deployment": [],
-  "last_updated": "2026-10-20 17:02:58"
+  "last_updated": "2026-12-14 21:58:44"
 },
 {
   "name": "CALIPER",
@@ -12235,7 +12235,7 @@
     {
       "name": "release_docs/CHANGELOG.md",
       "url": "https://github.com/HDFGroup/hdf5/blob/HEAD/release_docs/CHANGELOG.md",
-      "timestamp": "2026-12-09 17:06:31",
+      "timestamp": "2026-12-14 21:03:35",
       "content": "<p>v2.4.0 --- November X , 2026</p>\n<h1>🔺 HDF5 Changelog</h1>\n<p>All notable changes to this project will be documented in this file. This document describes the differences between this release and the previous\nHDF5 release, platforms tested, and known problems in this release.</p>\n<p>For releases prior to version 2.0.0, please see the release.txt file and for more details check the HISTORY*.txt files in the HDF5 source.</p>"
     }
   ],
@@ -14311,7 +14311,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-09 17:06:31"
+  "last_updated": "2026-12-14 21:03:35"
 },
 {
   "name": "HPCTOOLKIT",
@@ -14846,7 +14846,7 @@
     {
       "name": "README.rst",
       "url": "https://github.com/STEllAR-GROUP/hpx/blob/HEAD/README.rst",
-      "timestamp": "2026-10-27 13:14:39",
+      "timestamp": "2026-12-14 03:01:57",
       "content": "..\n    Copyright (c) 2007-2026 Louisiana State University\n\n    SPDX-License-Identifier: BSL-1.0\n    Distributed under the Boost Software License, Version 1.0. (See accompanying\n    file LICENSE_1_0.txt or copy at http://www.boost.org/LICENSE_1_0.txt)\n\n|github_status| |codacy_quality| |OpenSSF| |CFF| |JOSS| |zenodo_doi|\n\nDocumentation: `latest &lt;https://docs.hpx.dev/latest/html/index.html&gt;`_,\n`development (master) &lt;https://docs.hpx.dev/branches/master/html/index.html&gt;`_, also |deepwiki|"
     },
     {
@@ -15511,7 +15511,7 @@
       ]
     }
   ],
-  "last_updated": "2026-10-27 13:14:39"
+  "last_updated": "2026-12-14 03:01:57"
 },
 {
   "name": "HYPRE",
@@ -24713,7 +24713,7 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/ICLDisco/parsec/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-12-11 21:54:57",
+      "timestamp": "2026-12-14 00:45:54",
       "content": "<p>This file contains the main features as well as overviews of specific\nchanges to this project (since v1.1.0).</p>\n<p>The format is based on <a href=\"https://keepachangelog.com/en/1.0.0/\">Keep a Changelog</a>,\nand this project adheres to <a href=\"https://semver.org/spec/v2.0.0.html\">Semantic Versioning</a>.</p>\n<h2>Unreleased</h2>\n<h3>Added</h3>\n<ul>\n<li><code>parsec_config_t</code>: per-object key/value configuration, keyed by MCA parameter\n   names and overriding them. See <code>parsec_init_config()</code> and</li>\n</ul>"
     },
     {
@@ -25096,7 +25096,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-11 21:54:57"
+  "last_updated": "2026-12-14 00:45:54"
 },
 {
   "name": "PETSC",
@@ -33175,8 +33175,8 @@
     {
       "name": "CHANGES.current",
       "url": "https://github.com/swig/swig/blob/HEAD/CHANGES.current",
-      "timestamp": "2026-12-12 16:31:08",
-      "content": "Below are the changes for the current release.\nSee the CHANGES file for changes in older releases.\nSee the RELEASENOTES file for a summary of changes in each release.\nIssue # numbers mentioned below can be found on Github. For more details, add\nthe issue number to the end of the URL: https://github.com/swig/swig/issues/\n\nVersion 4.6.0 (in progress)\n===========================\n\n2026-12-12: jschueller, wsfulton"
+      "timestamp": "2026-12-13 22:14:08",
+      "content": "Below are the changes for the current release.\nSee the CHANGES file for changes in older releases.\nSee the RELEASENOTES file for a summary of changes in each release.\nIssue # numbers mentioned below can be found on Github. For more details, add\nthe issue number to the end of the URL: https://github.com/swig/swig/issues/\n\nVersion 4.6.0 (in progress)\n===========================\n\n2026-12-12: wsfulton"
     },
     {
       "name": "LICENSE",
@@ -34128,7 +34128,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-12 16:31:08"
+  "last_updated": "2026-12-13 22:14:08"
 },
 {
   "name": "SYCLPARALLELSTL",
@@ -42424,7 +42424,7 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/LLNL/conduit/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-12-02 17:56:27",
+      "timestamp": "2026-12-14 17:29:33",
       "content": "<h1>Conduit Changelog</h1>\n<p>Notable changes to Conduit are documented in this file.</p>\n<p>The format is based on <a href=\"https://keepachangelog.com/en/1.0.0/\">Keep a Changelog</a>,\nand this project aspires to adhere to <a href=\"https://semver.org/spec/v2.0.0.html\">Semantic Versioning</a>.</p>\n<h2>Unreleased</h2>\n<h3>Added</h3>\n<h4>General</h4>\n<h4>Conduit</h4>\n<ul>\n<li>Added <code>CONDUIT_INDEX_KIND</code> to the Fortran <code>conduit</code> module, the integer kind of <code>conduit_index_t</code>.</li>\n</ul>"
     },
     {
@@ -43232,7 +43232,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-08 02:39:04"
+  "last_updated": "2026-12-14 17:29:33"
 },
 {
   "name": "QUO",
@@ -56653,8 +56653,8 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/wannier-developers/wannier90/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-11-24 10:51:35",
-      "content": "<h1>CHANGELOG of Wannier90</h1>\n<h2>v4.0.4 (24 November 2026)</h2>\n<h3>Various improvements and bugfixes</h3>\n<ul>\n<li>\n<p>Fixed <code>restart = wannierise</code> restart from checkpoint (previously U matrix was incorrectly overwritten) <a href=\"https://github.com/wannier-developers/wannier90/pull/764\">[#764]</a> <a href=\"https://github.com/wannier-developers/wannier90/issues/759\">[#759]</a></p>\n</li>\n<li>\n<p><code>w90_get_proj</code> returns default <code>s = 0</code> for non-spinor runs <a href=\"https://github.com/wannier-developers/wannier90/pull/749\">[#749]</a> <a href=\"https://github.com/wannier-developers/wannier90/issues/748\">[#748]</a></p>\n</li>\n</ul>"
+      "timestamp": "2026-12-14 17:19:46",
+      "content": "<h1>CHANGELOG of Wannier90</h1>\n<h2>Unreleased</h2>\n<ul>\n<li>Test the installed Fedora packages as a regular user, verify CMake selects the expected MPI variant, and discard passing regression work directories in Testing Farm. <a href=\"https://github.com/wannier-developers/wannier90/pull/774\">[#774]</a></li>\n</ul>\n<h2>v4.0.4 (24 November 2026)</h2>\n<h3>Various improvements and bugfixes</h3>\n<ul>\n<li>Fixed <code>restart = wannierise</code> restart from checkpoint (previously U matrix was incorrectly overwritten) <a href=\"https://github.com/wannier-developers/wannier90/pull/764\">[#764]</a> <a href=\"https://github.com/wannier-developers/wannier90/issues/759\">[#759]</a></li>\n</ul>"
     },
     {
       "name": "CONTRIBUTING.md",
@@ -56725,7 +56725,7 @@
       ]
     }
   ],
-  "last_updated": "2026-11-24 10:51:35"
+  "last_updated": "2026-12-14 17:19:46"
 },
 {
   "name": "LIBPRESSIO",
@@ -57116,12 +57116,12 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/google/jax/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-12-10 15:37:41",
+      "timestamp": "2026-12-15 02:03:56",
       "content": "<h1>Change log</h1>\n<p>Best viewed <a href=\"https://docs.jax.dev/en/latest/changelog.html\">here</a>.\nFor the changes specific to the experimental Pallas APIs,\nsee {ref}<code>pallas-changelog</code>.</p>\n<p>JAX follows Effort-based versioning; for a discussion of this and JAX&#x27;s API\ncompatibility policy, refer to {ref}<code>api-compatibility</code>. For the Python and\nNumPy version support policy, refer to {ref}<code>version-support-policy</code>.</p>\n<h2>Unreleased</h2>"
     }
   ],
   "deployment": [],
-  "last_updated": "2026-12-10 15:37:41"
+  "last_updated": "2026-12-15 02:03:56"
 },
 {
   "name": "PANDAS",
@@ -57347,14 +57347,14 @@
     {
       "name": "README.md",
       "url": "https://github.com/openai/openai-python/blob/HEAD/README.md",
-      "timestamp": "2026-12-12 19:05:04",
+      "timestamp": "2026-12-15 03:11:28",
       "content": "<h1>OpenAI Python API library</h1>\n<p><a href=\"https://pypi.org/project/openai/\">)</a></p>\n<p>The OpenAI Python library provides convenient access to the OpenAI REST API from any Python 3.10+\napplication. The library includes type definitions for all request params and response fields,\nand offers both synchronous and asynchronous clients powered by <a href=\"https://httpx2.pydantic.dev/\">HTTPX2</a>.</p>\n<p>It is generated from our <a href=\"https://github.com/openai/openai-openapi\">OpenAPI specification</a>.</p>"
     },
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/openai/openai-python/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-12-12 04:21:54",
-      "content": "<h1>Changelog</h1>\n<h2>Unreleased (next minor)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>websockets:</strong> Opt in to SDK errors on connect with <code>websocket_connection_options={&amp;quot;use_sdk_errors&amp;quot;: True}</code> (default in v4) (<a href=\"https://github.com/openai/openai-python/issues/4384\">#4384</a>).</li>\n</ul>\n<h2><a href=\"https://github.com/openai/openai-python/compare/v3.67.0...v3.68.0\">3.68.0</a> (2026-12-12)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>api:</strong> support agent session expiration (<a href=\"https://github.com/openai/openai-python/issues/4401\">#4401</a>) (<a href=\"https://github.com/openai/openai-python/commit/2be378765ab856018b10d3171f10012f5c9fd853\">2be3787</a>)</li>\n</ul>"
+      "timestamp": "2026-12-14 22:02:08",
+      "content": "<h1>Changelog</h1>\n<h2>Unreleased (next minor)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>websockets:</strong> Opt in to SDK errors on connect with <code>websocket_connection_options={&amp;quot;use_sdk_errors&amp;quot;: True}</code> (default in v4) (<a href=\"https://github.com/openai/openai-python/issues/4384\">#4384</a>).</li>\n</ul>\n<h2><a href=\"https://github.com/openai/openai-python/compare/v3.69.0...v3.69.1\">3.69.1</a> (2026-12-14)</h2>\n<h3>Bug Fixes</h3>\n<ul>\n<li><strong>api:</strong> document two deprecated Responses model aliases (<a href=\"https://github.com/openai/openai-python/issues/4413\">#4413</a>) (<a href=\"https://github.com/openai/openai-python/commit/a9fe185c33fc402bde188713d475505b64162730\">a9fe185</a>)</li>\n</ul>"
     },
     {
       "name": "LICENSE",
@@ -57364,7 +57364,7 @@
     }
   ],
   "deployment": [],
-  "last_updated": "2026-12-12 19:05:04"
+  "last_updated": "2026-12-15 03:11:28"
 },
 {
   "name": "DEEPHYPER",
@@ -57992,7 +57992,7 @@
     {
       "name": "README.md",
       "url": "https://github.com/CEED/libCEED/blob/HEAD/README.md",
-      "timestamp": "2026-11-21 10:20:45",
+      "timestamp": "2026-12-12 22:52:52",
       "content": "<h1>libCEED: Efficient Extensible Discretization</h1>\n<h2>Summary and Purpose</h2>\n<p>libCEED provides fast algebra for element-based discretizations, designed for performance portability, run-time flexibility, and clean embedding in higher level libraries and applications.\nIt offers a C99 interface as well as bindings for Fortran, Python, Julia, and Rust.\nWhile our focus is on high-order finite elements, the approach is mostly algebraic and thus applicable to other discretizations in factored form, as explained inAPI implementation portion of the <a href=\"https://libceed.org/en/latest/api\">documentation</a> and the <a href=\"https://libceed.org/_/downloads/en/latest/pdf/\">user manual</a>.</p>"
     },
     {
@@ -58009,7 +58009,7 @@
     }
   ],
   "deployment": [],
-  "last_updated": "2026-11-21 10:20:45"
+  "last_updated": "2026-12-12 22:52:52"
 },
 {
   "name": "BIONEMO-FRAMEWORK",
@@ -58054,12 +58054,12 @@
     {
       "name": "LICENSE",
       "url": "https://github.com/NVIDIA/NeMo/blob/HEAD/LICENSE",
-      "timestamp": "2026-09-03 16:16:09",
-      "content": "                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      &quot;License&quot; shall mean the terms and conditions for use, reproduction,\n      and distribution as defined by Sections 1 through 9 of this document."
+      "timestamp": "2026-12-14 20:20:31",
+      "content": "Copyright (c) 2019-2026 NVIDIA CORPORATION &amp; AFFILIATES. All rights reserved.\n\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION\n\n   1. Definitions.\n\n      &quot;License&quot; shall mean the terms and conditions for use, reproduction,"
     }
   ],
   "deployment": [],
-  "last_updated": "2026-11-05 18:58:47"
+  "last_updated": "2026-12-14 20:20:31"
 },
 {
   "name": "LLVM-PROJECT",
@@ -58515,7 +58515,7 @@
     {
       "name": "README.md",
       "url": "https://github.com/diatomic/diy/blob/master/README.md",
-      "timestamp": "2024-08-14 20:44:34",
+      "timestamp": "2026-12-14 20:08:54",
       "content": "<h2>DIY is a block-parallel library</h2>\n<p>DIY is a block-parallel library for implementing scalable algorithms that can execute both\nin-core and out-of-core. The same program can be executed with one or more threads per MPI\nprocess, seamlessly combining distributed-memory message passing with shared-memory thread\nparallelism.  The abstraction enabling these capabilities is block parallelism; blocks\nand their message queues are mapped onto processing elements (MPI processes or threads) and are</p>"
     },
     {
@@ -58532,7 +58532,7 @@
     }
   ],
   "deployment": [],
-  "last_updated": "2024-08-14 20:44:34"
+  "last_updated": "2026-12-14 20:08:54"
 },
 {
   "name": "EXARL",
