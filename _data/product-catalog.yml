@@ -12223,7 +12223,7 @@
     {
       "name": "README.md",
       "url": "https://github.com/HDFGroup/hdf5/blob/HEAD/README.md",
-      "timestamp": "2026-11-30 16:12:00",
+      "timestamp": "2026-12-16 21:08:25",
       "content": "<p>&lt;div align=&quot;center&quot;&gt;</p>\n<p>&lt;/div&gt;</p>\n<hr />\n<h2>What is HDF5?</h2>\n<p>This repository contains a high-performance library&#x27;s source code and a file format\nspecification that implements the HDF5® data model. The model has been adopted across\nmany industries, and this implementation has become a de facto data management standard\nin science, engineering, and research communities worldwide.</p>\n<p>The HDF Group is the developer, maintainer, and steward of HDF5 software. Find more</p>"
     },
     {
@@ -14311,7 +14311,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-14 21:03:35"
+  "last_updated": "2026-12-16 21:08:25"
 },
 {
   "name": "HPCTOOLKIT",
@@ -33175,8 +33175,8 @@
     {
       "name": "CHANGES.current",
       "url": "https://github.com/swig/swig/blob/HEAD/CHANGES.current",
-      "timestamp": "2026-12-15 12:23:03",
-      "content": "Below are the changes for the current release.\nSee the CHANGES file for changes in older releases.\nSee the RELEASENOTES file for a summary of changes in each release.\nIssue # numbers mentioned below can be found on Github. For more details, add\nthe issue number to the end of the URL: https://github.com/swig/swig/issues/\n\nVersion 4.6.0 (in progress)\n===========================\n\n2026-12-15: wsfulton"
+      "timestamp": "2026-12-16 08:44:22",
+      "content": "Below are the changes for the current release.\nSee the CHANGES file for changes in older releases.\nSee the RELEASENOTES file for a summary of changes in each release.\nIssue # numbers mentioned below can be found on Github. For more details, add\nthe issue number to the end of the URL: https://github.com/swig/swig/issues/\n\nVersion 4.6.0 (in progress)\n===========================\n\n2026-12-16: wsfulton"
     },
     {
       "name": "LICENSE",
@@ -34128,7 +34128,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-15 12:23:03"
+  "last_updated": "2026-12-16 08:44:22"
 },
 {
   "name": "SYCLPARALLELSTL",
@@ -52308,7 +52308,7 @@
     {
       "name": "RELEASE-NOTES.md",
       "url": "https://github.com/LLNL/axom/blob/HEAD/RELEASE-NOTES.md",
-      "timestamp": "2026-12-15 16:19:44",
+      "timestamp": "2026-12-15 21:20:05",
       "content": "<h1>Axom Software Release Notes</h1>\n<p>Notes describing significant changes in each Axom release are documented in this file.</p>\n<p>The format of this file is based on <a href=\"http://keepachangelog.com/en/1.0.0/\">Keep a Changelog</a>.</p>\n<p>The Axom project release numbers follow <a href=\"http://semver.org/spec/v2.0.0.html\">Semantic Versioning</a>.</p>\n<h2>[Unreleased] - Release date yyyy-mm-dd</h2>\n<h3>Added</h3>\n<ul>\n<li>Axom&#x27;s host execution-space default allocator is now a configure-time policy. The default policy is malloc, regardless</li>\n</ul>"
     },
     {
@@ -52610,7 +52610,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-15 16:19:44"
+  "last_updated": "2026-12-15 21:20:05"
 },
 {
   "name": "BRICKS",
@@ -55861,7 +55861,7 @@
     {
       "name": "README.md",
       "url": "https://github.com/plumed/plumed2/blob/HEAD/README.md",
-      "timestamp": "2026-12-11 08:19:30",
+      "timestamp": "2026-12-15 20:43:33",
       "content": "<h2>Branches and releases</h2>\n<p>Several branches and tags are stored on the git repository.</p>\n<p>Branches named <code>v2.X</code> correspond to release branches.</p>\n<p>Master branch may contain non tested features and is not expected to be used by non-developers.\nIt typically contains features that will be available on the next release.</p>\n<p>Tags named <code>v2.XbY</code> correspond to beta releases, use it with care.\nTags named <code>v2.X.Y</code> correspond to official releases, use the latest available.</p>"
     },
     {
@@ -56127,7 +56127,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-11 08:19:30"
+  "last_updated": "2026-12-15 20:43:33"
 },
 {
   "name": "METALL",
@@ -57116,12 +57116,12 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/google/jax/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-12-15 02:03:56",
+      "timestamp": "2026-12-16 06:43:52",
       "content": "<h1>Change log</h1>\n<p>Best viewed <a href=\"https://docs.jax.dev/en/latest/changelog.html\">here</a>.\nFor the changes specific to the experimental Pallas APIs,\nsee {ref}<code>pallas-changelog</code>.</p>\n<p>JAX follows Effort-based versioning; for a discussion of this and JAX&#x27;s API\ncompatibility policy, refer to {ref}<code>api-compatibility</code>. For the Python and\nNumPy version support policy, refer to {ref}<code>version-support-policy</code>.</p>\n<h2>Unreleased</h2>"
     }
   ],
   "deployment": [],
-  "last_updated": "2026-12-15 02:03:56"
+  "last_updated": "2026-12-16 06:43:52"
 },
 {
   "name": "PANDAS",
@@ -57140,8 +57140,8 @@
     {
       "name": "README.md",
       "url": "https://github.com/pandas-dev/pandas/blob/HEAD/README.md",
-      "timestamp": "2026-11-10 23:21:08",
-      "content": "<p>&lt;picture align=&quot;center&quot;&gt;\n  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://pandas.pydata.org/static/img/pandas_white.svg&quot;&gt;</p>\n<p>&lt;/picture&gt;</p>\n<hr />\n<h1>pandas: A Powerful Python Data Analysis Toolkit</h1>\n<p>| | |\n| --- | --- |\n| Testing |   |\n| Package |     |\n| Meta |       |</p>\n<h2>What is it?</h2>\n<p><strong>pandas</strong> is a Python package that provides fast, flexible, and expressive data</p>"
+      "timestamp": "2026-12-16 20:26:32",
+      "content": "<p>&lt;picture align=&quot;center&quot;&gt;\n  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://pandas.pydata.org/static/img/pandas_white.svg&quot;&gt;</p>\n<p>&lt;/picture&gt;</p>\n<hr />\n<h1>pandas: A Powerful Python Data Analysis Toolkit</h1>\n<p>| | |\n| --- | --- |\n| Testing |   |\n| Package |     |\n| Meta |       |</p>\n<p><strong>pandas</strong> is an open-source Python library for working with structured data,</p>"
     },
     {
       "name": "LICENSE",
@@ -57201,7 +57201,7 @@
       ]
     }
   ],
-  "last_updated": "2026-11-10 23:21:08"
+  "last_updated": "2026-12-16 20:26:32"
 },
 {
   "name": "SCIKIT-LEARN",
@@ -57353,8 +57353,8 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/openai/openai-python/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-12-16 01:47:10",
-      "content": "<h1>Changelog</h1>\n<h2>Unreleased (next minor)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>websockets:</strong> Opt in to SDK errors on connect with <code>websocket_connection_options={&amp;quot;use_sdk_errors&amp;quot;: True}</code> (default in v4) (<a href=\"https://github.com/openai/openai-python/issues/4384\">#4384</a>).</li>\n</ul>\n<h2><a href=\"https://github.com/openai/openai-python/compare/v3.69.1...v3.70.0\">3.70.0</a> (2026-12-16)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>api:</strong> add agent session budget warning event (<a href=\"https://github.com/openai/openai-python/issues/4427\">#4427</a>) (<a href=\"https://github.com/openai/openai-python/commit/9007279e3372a7f401b5b5697a874358dd1f4ae8\">9007279</a>)</li>\n</ul>"
+      "timestamp": "2026-12-16 22:24:30",
+      "content": "<h1>Changelog</h1>\n<h2>Unreleased (next minor)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>websockets:</strong> Opt in to SDK errors on connect with <code>websocket_connection_options={&amp;quot;use_sdk_errors&amp;quot;: True}</code> (default in v4) (<a href=\"https://github.com/openai/openai-python/issues/4384\">#4384</a>).</li>\n</ul>\n<h2><a href=\"https://github.com/openai/openai-python/compare/v3.71.0...v3.72.0\">3.72.0</a> (2026-12-16)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>api:</strong> expose agent session outcome status (<a href=\"https://github.com/openai/openai-python/issues/4426\">#4426</a>) (<a href=\"https://github.com/openai/openai-python/commit/43ed97a9f81357944cdb16a380eeaf811767eb4c\">43ed97a</a>)</li>\n</ul>"
     },
     {
       "name": "LICENSE",
@@ -57364,7 +57364,7 @@
     }
   ],
   "deployment": [],
-  "last_updated": "2026-12-16 01:47:10"
+  "last_updated": "2026-12-16 22:24:30"
 },
 {
   "name": "DEEPHYPER",
@@ -57992,8 +57992,8 @@
     {
       "name": "README.md",
       "url": "https://github.com/CEED/libCEED/blob/HEAD/README.md",
-      "timestamp": "2026-12-12 22:52:52",
-      "content": "<h1>libCEED: Efficient Extensible Discretization</h1>\n<h2>Summary and Purpose</h2>\n<p>libCEED provides fast algebra for element-based discretizations, designed for performance portability, run-time flexibility, and clean embedding in higher level libraries and applications.\nIt offers a C99 interface as well as bindings for Fortran, Python, Julia, and Rust.\nWhile our focus is on high-order finite elements, the approach is mostly algebraic and thus applicable to other discretizations in factored form, as explained inAPI implementation portion of the <a href=\"https://libceed.org/en/latest/api\">documentation</a> and the <a href=\"https://libceed.org/_/downloads/en/latest/pdf/\">user manual</a>.</p>"
+      "timestamp": "2026-12-16 10:31:11",
+      "content": "<h1>libCEED: Efficient Extensible Discretization</h1>\n<h2>Summary and Purpose</h2>\n<p>libCEED provides fast algebra for element-based discretizations, designed for performance portability, run-time flexibility, and clean embedding in higher level libraries and applications.\nIt offers a C99 interface as well as bindings for Fortran, Python, Julia, and Rust.\nWhile our focus is on high-order finite elements, the approach is mostly algebraic and thus applicable to other discretizations in factored form, as explained in the implementation portion of the <a href=\"https://libceed.org/en/latest/api\">documentation</a> and the <a href=\"https://libceed.org/_/downloads/en/latest/pdf/\">user manual</a>.</p>"
     },
     {
       "name": "LICENSE",
@@ -58009,7 +58009,7 @@
     }
   ],
   "deployment": [],
-  "last_updated": "2026-12-12 22:52:52"
+  "last_updated": "2026-12-16 10:31:11"
 },
 {
   "name": "BIONEMO-FRAMEWORK",
