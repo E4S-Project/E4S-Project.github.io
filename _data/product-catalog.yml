@@ -12235,7 +12235,7 @@
     {
       "name": "release_docs/CHANGELOG.md",
       "url": "https://github.com/HDFGroup/hdf5/blob/HEAD/release_docs/CHANGELOG.md",
-      "timestamp": "2026-12-14 21:03:35",
+      "timestamp": "2026-12-17 18:30:27",
       "content": "<p>v2.4.0 --- November X , 2026</p>\n<h1>🔺 HDF5 Changelog</h1>\n<p>All notable changes to this project will be documented in this file. This document describes the differences between this release and the previous\nHDF5 release, platforms tested, and known problems in this release.</p>\n<p>For releases prior to version 2.0.0, please see the release.txt file and for more details check the HISTORY*.txt files in the HDF5 source.</p>"
     }
   ],
@@ -14311,7 +14311,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-16 21:08:25"
+  "last_updated": "2026-12-17 18:30:27"
 },
 {
   "name": "HPCTOOLKIT",
@@ -19882,7 +19882,7 @@
     {
       "name": "ReleaseNotes",
       "url": "https://github.com/icl-utk-edu/magma/blob/HEAD/ReleaseNotes",
-      "timestamp": "2026-03-04 12:20:51",
+      "timestamp": "2026-11-16 20:50:26",
       "content": "             MAGMA Release Notes\n\n-----------------------------------------------------\n\nMAGMA is intended for CUDA enabled NVIDIA GPUs and HIP enabled AMD GPUs.\nIt supports NVIDIA&#x27;s Kepler, Maxwell, Pascal, Volta, Turing, Ampere, and Hopper\nGPUs, and AMD&#x27;s HIP GPUs.\n\nIncluded are routines for the following algorithms:\n\n    * LU, QR, and Cholesky factorizations\n    * Hessenberg, bidiagonal, and tridiagonal reductions"
     },
     {
@@ -20249,7 +20249,7 @@
       ]
     }
   ],
-  "last_updated": "2026-03-04 12:20:51"
+  "last_updated": "2026-11-16 20:50:26"
 },
 {
   "name": "LEGION",
@@ -20274,8 +20274,8 @@
     {
       "name": "CHANGES.txt",
       "url": "https://github.com/StanfordLegion/legion/blob/HEAD/CHANGES.txt",
-      "timestamp": "2026-10-03 15:57:42",
-      "content": "This file lists the major changes as they appear in the stable branch.  No\nattempt is made to keep this list accurate for the master branch.\n\nVersion 26.09.1 (October 4, 2026)\n * Legion\n    - Fixes a regression from the previous release\n    - Fixes building Realm with MPI when `Legion_NETWORKS=mpi` is enabled\n\nVersion 26.09.0 (September 30, 2026)\n * Legion\n    - Work was done this quarter to formalize several important"
+      "timestamp": "2026-12-17 17:21:32",
+      "content": "This file lists the major changes as they appear in the stable branch.  No\nattempt is made to keep this list accurate for the master branch.\n\nVersion 26.12.0 (December 21, 2026)\n * Legion\n   - Must epoch launches are now deprecated and will be removed in the \n     next release. Please migrate to using concurrent index space task \n     launches if you still need to guarantee concurrent execution.\n   - Continued improvements to the internal distributed collectable"
     },
     {
       "name": "LICENSE.txt",
@@ -20891,7 +20891,7 @@
       ]
     }
   ],
-  "last_updated": "2026-10-03 15:57:42"
+  "last_updated": "2026-12-17 17:21:32"
 },
 {
   "name": "LIBENSEMBLE",
@@ -33175,8 +33175,8 @@
     {
       "name": "CHANGES.current",
       "url": "https://github.com/swig/swig/blob/HEAD/CHANGES.current",
-      "timestamp": "2026-12-16 08:44:22",
-      "content": "Below are the changes for the current release.\nSee the CHANGES file for changes in older releases.\nSee the RELEASENOTES file for a summary of changes in each release.\nIssue # numbers mentioned below can be found on Github. For more details, add\nthe issue number to the end of the URL: https://github.com/swig/swig/issues/\n\nVersion 4.6.0 (in progress)\n===========================\n\n2026-12-16: wsfulton"
+      "timestamp": "2026-12-17 10:47:39",
+      "content": "Below are the changes for the current release.\nSee the CHANGES file for changes in older releases.\nSee the RELEASENOTES file for a summary of changes in each release.\nIssue # numbers mentioned below can be found on Github. For more details, add\nthe issue number to the end of the URL: https://github.com/swig/swig/issues/\n\nVersion 4.6.0 (in progress)\n===========================\n\n2026-12-17: vadz, wsfulton"
     },
     {
       "name": "LICENSE",
@@ -34128,7 +34128,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-16 08:44:22"
+  "last_updated": "2026-12-17 10:47:39"
 },
 {
   "name": "SYCLPARALLELSTL",
@@ -42424,7 +42424,7 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/LLNL/conduit/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-12-14 17:29:33",
+      "timestamp": "2026-12-17 23:02:47",
       "content": "<h1>Conduit Changelog</h1>\n<p>Notable changes to Conduit are documented in this file.</p>\n<p>The format is based on <a href=\"https://keepachangelog.com/en/1.0.0/\">Keep a Changelog</a>,\nand this project aspires to adhere to <a href=\"https://semver.org/spec/v2.0.0.html\">Semantic Versioning</a>.</p>\n<h2>Unreleased</h2>\n<h3>Added</h3>\n<h4>General</h4>\n<h4>Conduit</h4>\n<ul>\n<li>Added <code>CONDUIT_INDEX_KIND</code> to the Fortran <code>conduit</code> module, the integer kind of <code>conduit_index_t</code>.</li>\n</ul>"
     },
     {
@@ -43232,7 +43232,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-14 17:29:33"
+  "last_updated": "2026-12-17 23:02:47"
 },
 {
   "name": "QUO",
@@ -57347,14 +57347,14 @@
     {
       "name": "README.md",
       "url": "https://github.com/openai/openai-python/blob/HEAD/README.md",
-      "timestamp": "2026-12-15 19:11:46",
+      "timestamp": "2026-12-17 17:48:15",
       "content": "<h1>OpenAI Python API library</h1>\n<p><a href=\"https://pypi.org/project/openai/\">)</a></p>\n<p>The OpenAI Python library provides convenient access to the OpenAI REST API from any Python 3.10+\napplication. The library includes type definitions for all request params and response fields,\nand offers both synchronous and asynchronous clients powered by <a href=\"https://httpx2.pydantic.dev/\">HTTPX2</a>.</p>\n<p>It is generated from our <a href=\"https://github.com/openai/openai-openapi\">OpenAPI specification</a>.</p>"
     },
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/openai/openai-python/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-12-16 22:24:30",
-      "content": "<h1>Changelog</h1>\n<h2>Unreleased (next minor)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>websockets:</strong> Opt in to SDK errors on connect with <code>websocket_connection_options={&amp;quot;use_sdk_errors&amp;quot;: True}</code> (default in v4) (<a href=\"https://github.com/openai/openai-python/issues/4384\">#4384</a>).</li>\n</ul>\n<h2><a href=\"https://github.com/openai/openai-python/compare/v3.71.0...v3.72.0\">3.72.0</a> (2026-12-16)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>api:</strong> expose agent session outcome status (<a href=\"https://github.com/openai/openai-python/issues/4426\">#4426</a>) (<a href=\"https://github.com/openai/openai-python/commit/43ed97a9f81357944cdb16a380eeaf811767eb4c\">43ed97a</a>)</li>\n</ul>"
+      "timestamp": "2026-12-18 03:32:12",
+      "content": "<h1>Changelog</h1>\n<h2>Unreleased (next minor)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>websockets:</strong> Opt in to SDK errors on connect with <code>websocket_connection_options={&amp;quot;use_sdk_errors&amp;quot;: True}</code> (default in v4) (<a href=\"https://github.com/openai/openai-python/issues/4384\">#4384</a>).</li>\n</ul>\n<h2><a href=\"https://github.com/openai/openai-python/compare/v3.72.0...v3.73.0\">3.73.0</a> (2026-12-18)</h2>\n<h3>Features</h3>\n<ul>\n<li><strong>api:</strong> support audio in Responses tool results (<a href=\"https://github.com/openai/openai-python/issues/4461\">#4461</a>) (<a href=\"https://github.com/openai/openai-python/commit/563d025d4042686d7bde53a8360a40bc891c2d51\">563d025</a>)</li>\n</ul>"
     },
     {
       "name": "LICENSE",
@@ -57364,7 +57364,7 @@
     }
   ],
   "deployment": [],
-  "last_updated": "2026-12-16 22:24:30"
+  "last_updated": "2026-12-18 03:32:12"
 },
 {
   "name": "DEEPHYPER",
@@ -58048,8 +58048,8 @@
     {
       "name": "README.md",
       "url": "https://github.com/NVIDIA/NeMo/blob/HEAD/README.md",
-      "timestamp": "2026-11-05 18:58:47",
-      "content": "<h1><strong>NVIDIA NeMo Speech</strong></h1>\n<p>Checkout our <a href=\"https://huggingface.co/collections/nvidia/nemotron-speech\">HuggingFace🤗 collection</a> for the latest open\nweight checkpoints and demos!</p>\n<h2>Updates</h2>\n<p>&gt; NeMo Speech 3.0 is now available as <a href=\"https://github.com/NVIDIA-NeMo/Speech/releases/tag/v3.0.0\">release v3.0.0</a>\n&gt; and in the <a href=\"https://catalog.ngc.nvidia.com/orgs/nvidia/containers/nemo-speech?version=26.07.00\">26.07.00 NeMo Speech NGC container</a>.</p>"
+      "timestamp": "2026-12-17 22:25:34",
+      "content": "<h1><strong>NVIDIA NeMo Speech</strong></h1>\n<p>Checkout our <a href=\"https://huggingface.co/collections/nvidia/nemotron-speech\">HuggingFace🤗 collection</a> for the latest open\nweight checkpoints and demos!</p>\n<h2>Updates</h2>\n<p>&gt; NeMo Speech 3.1.0 is now available as <a href=\"https://github.com/NVIDIA-NeMo/Speech/releases/tag/v3.1.0\">release v3.1.0</a>\n&gt; and in the <a href=\"https://catalog.ngc.nvidia.com/orgs/nvidia/containers/nemo-speech?version=26.11\">26.11 NeMo Speech NGC container</a>.</p>"
     },
     {
       "name": "LICENSE",
@@ -58059,7 +58059,7 @@
     }
   ],
   "deployment": [],
-  "last_updated": "2026-12-14 20:20:31"
+  "last_updated": "2026-12-17 22:25:34"
 },
 {
   "name": "LLVM-PROJECT",
@@ -58084,7 +58084,7 @@
     {
       "name": "LICENSE.TXT",
       "url": "https://github.com/llvm/llvm-project/blob/HEAD/LICENSE.TXT",
-      "timestamp": "2022-08-24 07:35:00",
+      "timestamp": "Unknown",
       "content": "==============================================================================\nThe LLVM Project is under the Apache License v2.0 with LLVM Exceptions:\n==============================================================================\n\n                                 Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION"
     }
   ],
