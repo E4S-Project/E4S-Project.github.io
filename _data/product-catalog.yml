@@ -21087,7 +21087,7 @@
     {
       "name": "CHANGELOG",
       "url": "https://github.com/mfem/mfem/blob/HEAD/CHANGELOG",
-      "timestamp": "2026-12-18 22:15:15",
+      "timestamp": "2026-12-20 00:29:16",
       "content": "                    Finite Element Discretization Library\n                                   __\n                       _ __ ___   / _|  ___  _ __ ___\n                      | &#x27;_ ` _ \\ | |_  / _ \\| &#x27;_ ` _ \\\n                      | | | | | ||  _||  __/| | | | | |\n\n                               https://mfem.org\n\nVersion 4.10.1 (development)\n============================\n\nGPU computing\n-------------"
     },
     {
@@ -21712,7 +21712,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-18 22:15:15"
+  "last_updated": "2026-12-20 00:29:16"
 },
 {
   "name": "MPICH",
@@ -24707,14 +24707,14 @@
     {
       "name": "README.rst",
       "url": "https://github.com/ICLDisco/parsec/blob/HEAD/README.rst",
-      "timestamp": "2026-12-01 17:47:14",
-      "content": "PaRSEC\n======\n\nPaRSEC: the Parallel Runtime Scheduler and Execution Controller for\nmicro-tasks on distributed heterogeneous systems.\n\nFeatures\n--------\n\nPaRSEC_ is a generic framework for architecture aware scheduling and\nmanagement of micro-tasks on distributed many-core heterogeneous\narchitectures. Applications are expressed as a Direct Acyclic Graph of tasks\nwith labeled edges designating data dependencies. PaRSEC assigns computation"
+      "timestamp": "2026-12-22 21:31:08",
+      "content": "PaRSEC\n======\n\nPaRSEC (Parallel Runtime Scheduler and Execution Controller) is a task-based\nruntime system for scientific computing on multicore processors and\nGPU-accelerated clusters.\n\nApplications describe their computation as a directed acyclic graph (DAG).\nEach vertex represents a task, and each edge represents a dependency between\ntasks. PaRSEC schedules ready tasks on CPUs and GPUs and moves data between"
     },
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/ICLDisco/parsec/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-12-22 19:47:54",
-      "content": "<p>This file contains the main features as well as overviews of specific\nchanges to this project (since v1.1.0).</p>\n<p>The format is based on <a href=\"https://keepachangelog.com/en/1.0.0/\">Keep a Changelog</a>,\nand this project adheres to <a href=\"https://semver.org/spec/v2.0.0.html\">Semantic Versioning</a>.</p>\n<h2>Unreleased</h2>\n<h3>Added</h3>\n<ul>\n<li><code>parsec_config_t</code>: per-object key/value configuration, keyed by MCA parameter\n   names and overriding them. See <code>parsec_init_config()</code> and</li>\n</ul>"
+      "timestamp": "2026-12-24 03:49:55",
+      "content": "<p>This file contains the main features as well as overviews of specific\nchanges to this project (since v1.1.0).</p>\n<p>The format is based on <a href=\"https://keepachangelog.com/en/1.0.0/\">Keep a Changelog</a>.\nPaRSEC versions use <code>MAJOR.MINOR.YYMM</code>: the major number changes for\nincompatible API or ABI changes, the minor number for compatible API\nadditions, and the last field identifies the release year and month.</p>\n<p>Unreleased</p>"
     },
     {
       "name": "LICENSE.txt",
@@ -25096,7 +25096,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-22 19:47:54"
+  "last_updated": "2026-12-24 03:49:55"
 },
 {
   "name": "PETSC",
@@ -33175,8 +33175,8 @@
     {
       "name": "CHANGES.current",
       "url": "https://github.com/swig/swig/blob/HEAD/CHANGES.current",
-      "timestamp": "2026-12-20 17:29:34",
-      "content": "Below are the changes for the current release.\nSee the CHANGES file for changes in older releases.\nSee the RELEASENOTES file for a summary of changes in each release.\nIssue # numbers mentioned below can be found on Github. For more details, add\nthe issue number to the end of the URL: https://github.com/swig/swig/issues/\n\nVersion 4.6.0 (in progress)\n===========================\n\n2026-12-20: wsfulton"
+      "timestamp": "2026-12-23 07:31:26",
+      "content": "Below are the changes for the current release.\nSee the CHANGES file for changes in older releases.\nSee the RELEASENOTES file for a summary of changes in each release.\nIssue # numbers mentioned below can be found on Github. For more details, add\nthe issue number to the end of the URL: https://github.com/swig/swig/issues/\n\nVersion 4.6.0 (in progress)\n===========================\n\n2026-12-22: wsfulton"
     },
     {
       "name": "LICENSE",
@@ -34128,7 +34128,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-20 17:29:34"
+  "last_updated": "2026-12-23 07:31:26"
 },
 {
   "name": "SYCLPARALLELSTL",
@@ -55861,7 +55861,7 @@
     {
       "name": "README.md",
       "url": "https://github.com/plumed/plumed2/blob/HEAD/README.md",
-      "timestamp": "2026-12-15 20:43:33",
+      "timestamp": "2026-12-21 16:22:00",
       "content": "<h2>Branches and releases</h2>\n<p>Several branches and tags are stored on the git repository.</p>\n<p>Branches named <code>v2.X</code> correspond to release branches.</p>\n<p>Master branch may contain non tested features and is not expected to be used by non-developers.\nIt typically contains features that will be available on the next release.</p>\n<p>Tags named <code>v2.XbY</code> correspond to beta releases, use it with care.\nTags named <code>v2.X.Y</code> correspond to official releases, use the latest available.</p>"
     },
     {
@@ -56127,7 +56127,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-15 20:43:33"
+  "last_updated": "2026-12-21 16:22:00"
 },
 {
   "name": "METALL",
@@ -57038,7 +57038,7 @@
     {
       "name": "RELEASE.md",
       "url": "https://github.com/tensorflow/tensorflow/blob/HEAD/RELEASE.md",
-      "timestamp": "2026-12-21 21:16:45",
+      "timestamp": "2026-12-23 17:59:51",
       "content": "<h1>Release 2.23.0</h1>\n<h2>TensorFlow</h2>\n<p>&lt;INSERT SMALL BLURB ABOUT RELEASE FOCUS AREA AND POTENTIAL TOOLCHAIN CHANGES&gt;</p>\n<h3>Breaking Changes</h3>\n<ul>\n<li><strong>Build System</strong>:<ul>\n<li>TensorFlow now requires Bazel <strong>8.8.2</strong> and builds with <strong>Bzlmod</strong>\n    (<code>MODULE.bazel</code>) enabled by default (<code>--enable_bzlmod\n    --noenable_workspace</code>). Legacy <code>--config=workspace</code> builds remain\n    temporarily available on Linux and macOS during the transition while</li>\n</ul>\n</li>\n</ul>"
     },
     {
@@ -57049,7 +57049,7 @@
     }
   ],
   "deployment": [],
-  "last_updated": "2026-12-21 21:16:45"
+  "last_updated": "2026-12-23 17:59:51"
 },
 {
   "name": "PYTORCH",
@@ -57065,12 +57065,6 @@
     "Accelerator Support": "Product provides spack variants to enable accelerator support"
   },
   "docs": [
-    {
-      "name": "README.md",
-      "url": "https://github.com/pytorch/pytorch/blob/HEAD/README.md",
-      "timestamp": "2026-12-15 23:44:07",
-      "content": "<p>&lt;picture&gt;\n  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://github.com/pytorch/pytorch/raw/main/docs/source/_static/img/pytorch-logo-light.png&quot; /&gt;\n  &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;https://github.com/pytorch/pytorch/raw/main/docs/source/_static/img/pytorch-logo-dark.png&quot; /&gt;</p>\n<p>&lt;/picture&gt;</p>\n<hr />"
-    },
     {
       "name": "RELEASE.md",
       "url": "https://github.com/pytorch/pytorch/blob/HEAD/RELEASE.md",
@@ -57385,12 +57379,6 @@
       "url": "https://github.com/deephyper/deephyper/blob/HEAD/README.md",
       "timestamp": "2025-10-27 14:24:52",
       "content": "<p>&lt;p align=&quot;center&quot;&gt;</p>\n<p>&lt;/p&gt;</p>\n<h1>DeepHyper: A Python Package for Massively Parallel Hyperparameter Optimization in Machine Learning</h1>\n<p>DeepHyper is first and foremost a hyperparameter optimization (HPO) library. By leveraging this core HPO functionnality, DeepHyper also provides neural architecture search, multi-fidelity and ensemble capabilities. With DeepHyper, users can easily perform these tasks on a single machine or distributed across multiple machines, making it ideal for use in a variety of environments. Whether you’re a beginner looking to optimize your machine learning models or an experienced data scientist looking to streamline your workflow, DeepHyper has something to offer. So why wait? Start using DeepHyper today and take your machine learning skills to the next level!</p>"
-    },
-    {
-      "name": "LICENSE",
-      "url": "https://github.com/deephyper/deephyper/blob/HEAD/LICENSE",
-      "timestamp": "2025-02-17 16:53:04",
-      "content": "BSD 3-Clause License\n\nCopyright (c) 2018, UChicago Argonne, LLC and the DeepHyper Development Team\nAll Rights Reserved\n\nRedistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.\n\n2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution."
     }
   ],
   "deployment": [],
