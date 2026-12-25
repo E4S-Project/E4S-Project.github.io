@@ -12223,7 +12223,7 @@
     {
       "name": "README.md",
       "url": "https://github.com/HDFGroup/hdf5/blob/HEAD/README.md",
-      "timestamp": "2026-12-16 21:08:25",
+      "timestamp": "2026-12-24 19:35:08",
       "content": "<p>&lt;div align=&quot;center&quot;&gt;</p>\n<p>&lt;/div&gt;</p>\n<hr />\n<h2>What is HDF5?</h2>\n<p>This repository contains a high-performance library&#x27;s source code and a file format\nspecification that implements the HDF5® data model. The model has been adopted across\nmany industries, and this implementation has become a de facto data management standard\nin science, engineering, and research communities worldwide.</p>\n<p>The HDF Group is the developer, maintainer, and steward of HDF5 software. Find more</p>"
     },
     {
@@ -14311,7 +14311,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-21 23:05:13"
+  "last_updated": "2026-12-24 19:35:08"
 },
 {
   "name": "HPCTOOLKIT",
@@ -24713,7 +24713,7 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/ICLDisco/parsec/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-12-24 03:49:55",
+      "timestamp": "2026-12-24 22:06:39",
       "content": "<p>This file contains the main features as well as overviews of specific\nchanges to this project (since v1.1.0).</p>\n<p>The format is based on <a href=\"https://keepachangelog.com/en/1.0.0/\">Keep a Changelog</a>.\nPaRSEC versions use <code>MAJOR.MINOR.YYMM</code>: the major number changes for\nincompatible API or ABI changes, the minor number for compatible API\nadditions, and the last field identifies the release year and month.</p>\n<p>Unreleased</p>"
     },
     {
@@ -25096,7 +25096,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-24 03:49:55"
+  "last_updated": "2026-12-24 22:06:39"
 },
 {
   "name": "PETSC",
@@ -57066,20 +57066,14 @@
   },
   "docs": [
     {
-      "name": "RELEASE.md",
-      "url": "https://github.com/pytorch/pytorch/blob/HEAD/RELEASE.md",
-      "timestamp": "2026-12-15 17:55:20",
-      "content": "<h1>Releasing PyTorch</h1>\n<ul>\n<li><a href=\"#release-compatibility-matrix\">Release Compatibility Matrix</a><ul>\n<li><a href=\"#pytorch-cuda-support-matrix\">PyTorch CUDA Support Matrix</a></li>\n</ul>\n</li>\n<li><a href=\"#release-cadence\">Release Cadence</a></li>\n<li><a href=\"#general-overview\">General Overview</a><ul>\n<li><a href=\"#frequently-asked-questions\">Frequently Asked Questions</a></li>\n</ul>\n</li>\n<li><a href=\"#cutting-a-release-branch-preparations\">Cutting a release branch preparations</a></li>\n<li><a href=\"#cutting-release-branches\">Cutting release branches</a></li>\n</ul>"
-    },
-    {
-      "name": "LICENSE",
-      "url": "https://github.com/pytorch/pytorch/blob/HEAD/LICENSE",
-      "timestamp": "2026-12-18 10:38:47",
-      "content": "From PyTorch:\n\nCopyright (c) 2016-     Facebook, Inc            (Adam Paszke)\nCopyright (c) 2014-     Facebook, Inc            (Soumith Chintala)\nCopyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert)\nCopyright (c) 2012-2014 Deepmind Technologies    (Koray Kavukcuoglu)\nCopyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu)\nCopyright (c) 2011-2013 NYU                      (Clement Farabet)"
+      "name": "README.md",
+      "url": "https://github.com/pytorch/pytorch/blob/HEAD/README.md",
+      "timestamp": "2026-12-15 23:44:07",
+      "content": "<p>&lt;picture&gt;\n  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://github.com/pytorch/pytorch/raw/main/docs/source/_static/img/pytorch-logo-light.png&quot; /&gt;\n  &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;https://github.com/pytorch/pytorch/raw/main/docs/source/_static/img/pytorch-logo-dark.png&quot; /&gt;</p>\n<p>&lt;/picture&gt;</p>\n<hr />"
     }
   ],
   "deployment": [],
-  "last_updated": "2026-12-18 10:38:47"
+  "last_updated": "2026-12-15 23:44:07"
 },
 {
   "name": "JAX",
@@ -57379,6 +57373,12 @@
       "url": "https://github.com/deephyper/deephyper/blob/HEAD/README.md",
       "timestamp": "2025-10-27 14:24:52",
       "content": "<p>&lt;p align=&quot;center&quot;&gt;</p>\n<p>&lt;/p&gt;</p>\n<h1>DeepHyper: A Python Package for Massively Parallel Hyperparameter Optimization in Machine Learning</h1>\n<p>DeepHyper is first and foremost a hyperparameter optimization (HPO) library. By leveraging this core HPO functionnality, DeepHyper also provides neural architecture search, multi-fidelity and ensemble capabilities. With DeepHyper, users can easily perform these tasks on a single machine or distributed across multiple machines, making it ideal for use in a variety of environments. Whether you’re a beginner looking to optimize your machine learning models or an experienced data scientist looking to streamline your workflow, DeepHyper has something to offer. So why wait? Start using DeepHyper today and take your machine learning skills to the next level!</p>"
+    },
+    {
+      "name": "LICENSE",
+      "url": "https://github.com/deephyper/deephyper/blob/HEAD/LICENSE",
+      "timestamp": "2025-02-17 16:53:04",
+      "content": "BSD 3-Clause License\n\nCopyright (c) 2018, UChicago Argonne, LLC and the DeepHyper Development Team\nAll Rights Reserved\n\nRedistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:\n\n1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.\n\n2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution."
     }
   ],
   "deployment": [],
