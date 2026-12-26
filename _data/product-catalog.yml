@@ -57070,10 +57070,22 @@
       "url": "https://github.com/pytorch/pytorch/blob/HEAD/README.md",
       "timestamp": "2026-12-15 23:44:07",
       "content": "<p>&lt;picture&gt;\n  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://github.com/pytorch/pytorch/raw/main/docs/source/_static/img/pytorch-logo-light.png&quot; /&gt;\n  &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;https://github.com/pytorch/pytorch/raw/main/docs/source/_static/img/pytorch-logo-dark.png&quot; /&gt;</p>\n<p>&lt;/picture&gt;</p>\n<hr />"
+    },
+    {
+      "name": "RELEASE.md",
+      "url": "https://github.com/pytorch/pytorch/blob/HEAD/RELEASE.md",
+      "timestamp": "2026-12-15 17:55:20",
+      "content": "<h1>Releasing PyTorch</h1>\n<ul>\n<li><a href=\"#release-compatibility-matrix\">Release Compatibility Matrix</a><ul>\n<li><a href=\"#pytorch-cuda-support-matrix\">PyTorch CUDA Support Matrix</a></li>\n</ul>\n</li>\n<li><a href=\"#release-cadence\">Release Cadence</a></li>\n<li><a href=\"#general-overview\">General Overview</a><ul>\n<li><a href=\"#frequently-asked-questions\">Frequently Asked Questions</a></li>\n</ul>\n</li>\n<li><a href=\"#cutting-a-release-branch-preparations\">Cutting a release branch preparations</a></li>\n<li><a href=\"#cutting-release-branches\">Cutting release branches</a></li>\n</ul>"
+    },
+    {
+      "name": "LICENSE",
+      "url": "https://github.com/pytorch/pytorch/blob/HEAD/LICENSE",
+      "timestamp": "2026-12-18 10:38:47",
+      "content": "From PyTorch:\n\nCopyright (c) 2016-     Facebook, Inc            (Adam Paszke)\nCopyright (c) 2014-     Facebook, Inc            (Soumith Chintala)\nCopyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert)\nCopyright (c) 2012-2014 Deepmind Technologies    (Koray Kavukcuoglu)\nCopyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu)\nCopyright (c) 2011-2013 NYU                      (Clement Farabet)"
     }
   ],
   "deployment": [],
-  "last_updated": "2026-12-15 23:44:07"
+  "last_updated": "2026-12-18 10:38:47"
 },
 {
   "name": "JAX",
