@@ -14328,22 +14328,10 @@
   },
   "docs": [
     {
-      "name": "README.md",
-      "url": "https://gitlab.com/hpctoolkit/hpctoolkit/blob/HEAD/README.md",
-      "timestamp": "2025-08-29 17:23:36",
-      "content": "<h1>HPCToolkit</h1>\n<p>HPCToolkit is an integrated suite of tools for measurement and\nanalysis of program performance on computers ranging from multicore\ndesktop systems to GPU-accelerated supercomputers. HPCToolkit\nprovides accurate measurements of a program&#x27;s work, resource\nconsumption, and inefficiency, correlates these metrics with the\nprogram&#x27;s source code, works with multilingual, fully optimized</p>"
-    },
-    {
       "name": "LICENSE",
       "url": "https://gitlab.com/hpctoolkit/hpctoolkit/blob/HEAD/LICENSE",
       "timestamp": "2025-07-18 08:38:27",
       "content": "LICENSES/Apache-2.0.txt"
-    },
-    {
-      "name": "GOVERNANCE.md",
-      "url": "https://gitlab.com/hpctoolkit/hpctoolkit/blob/HEAD/GOVERNANCE.md",
-      "timestamp": "2025-02-18 10:31:21",
-      "content": "<h1>Governance</h1>\n<p>This repository is part of the HPCToolkit Project, a series of LF Projects, LLC. Information on the governance of the HPCToolkit Project is available at https://gitlab.com/hpctoolkit/governance.</p>\n<p>The project leads for this repository are listed below:</p>\n<ul>\n<li>John Mellor-Crummey (<a href=\"https://gitlab.com/jmellorcrummey\">@jmellorcrummey</a>)</li>\n</ul>"
     }
   ],
   "deployment": [
@@ -14827,7 +14815,7 @@
       ]
     }
   ],
-  "last_updated": "2025-08-29 17:23:36"
+  "last_updated": "2025-07-18 08:38:27"
 },
 {
   "name": "HPX",
@@ -14846,7 +14834,7 @@
     {
       "name": "README.rst",
       "url": "https://github.com/STEllAR-GROUP/hpx/blob/HEAD/README.rst",
-      "timestamp": "2026-12-14 03:01:57",
+      "timestamp": "2026-12-29 11:58:36",
       "content": "..\n    Copyright (c) 2007-2026 Louisiana State University\n\n    SPDX-License-Identifier: BSL-1.0\n    Distributed under the Boost Software License, Version 1.0. (See accompanying\n    file LICENSE_1_0.txt or copy at http://www.boost.org/LICENSE_1_0.txt)\n\n|github_status| |codacy_quality| |OpenSSF| |CFF| |JOSS| |zenodo_doi|\n\nDocumentation: `latest &lt;https://docs.hpx.dev/latest/html/index.html&gt;`_,\n`development (master) &lt;https://docs.hpx.dev/branches/master/html/index.html&gt;`_, also |deepwiki|"
     },
     {
@@ -15511,7 +15499,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-14 03:01:57"
+  "last_updated": "2026-12-29 11:58:36"
 },
 {
   "name": "HYPRE",
@@ -16841,7 +16829,7 @@
     {
       "name": "README.md",
       "url": "https://github.com/kokkos/kokkos/blob/HEAD/README.md",
-      "timestamp": "2026-11-10 16:02:57",
+      "timestamp": "2026-12-29 15:33:58",
       "content": "<p>&lt;div align=&quot;center&quot;&gt;</p>\n<p><a href=\"https://kokkos.org\"></a></p>\n<p>&lt;/div&gt;</p>\n<p>&lt;div align=&quot;center&quot;&gt;</p>\n<p><a href=\"https://hpsf.io\"></a>&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;\n<a href=\"https://hpsf.io/projects/#tab-established\"></a>&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;&amp;emsp;\n<a href=\"https://linuxfoundation.org\"></a></p>\n<p>&lt;/div&gt;</p>\n<h1>Kokkos: Core Libraries</h1>\n<p>Kokkos Core implements a programming model in C++ for writing performance portable</p>"
     },
     {
@@ -18850,7 +18838,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-03 15:05:08"
+  "last_updated": "2026-12-29 15:33:58"
 },
 {
   "name": "KOKKOS-KERNELS",
@@ -24713,7 +24701,7 @@
     {
       "name": "CHANGELOG.md",
       "url": "https://github.com/ICLDisco/parsec/blob/HEAD/CHANGELOG.md",
-      "timestamp": "2026-12-24 22:06:39",
+      "timestamp": "2026-12-29 16:42:17",
       "content": "<p>This file contains the main features as well as overviews of specific\nchanges to this project (since v1.1.0).</p>\n<p>The format is based on <a href=\"https://keepachangelog.com/en/1.0.0/\">Keep a Changelog</a>.\nPaRSEC versions use <code>MAJOR.MINOR.YYMM</code>: the major number changes for\nincompatible API or ABI changes, the minor number for compatible API\nadditions, and the last field identifies the release year and month.</p>\n<p>Unreleased</p>"
     },
     {
@@ -25096,7 +25084,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-24 22:06:39"
+  "last_updated": "2026-12-29 16:42:17"
 },
 {
   "name": "PETSC",
@@ -52308,7 +52296,7 @@
     {
       "name": "RELEASE-NOTES.md",
       "url": "https://github.com/LLNL/axom/blob/HEAD/RELEASE-NOTES.md",
-      "timestamp": "2026-12-15 21:20:05",
+      "timestamp": "2026-12-29 09:47:09",
       "content": "<h1>Axom Software Release Notes</h1>\n<p>Notes describing significant changes in each Axom release are documented in this file.</p>\n<p>The format of this file is based on <a href=\"http://keepachangelog.com/en/1.0.0/\">Keep a Changelog</a>.</p>\n<p>The Axom project release numbers follow <a href=\"http://semver.org/spec/v2.0.0.html\">Semantic Versioning</a>.</p>\n<h2>[Unreleased] - Release date yyyy-mm-dd</h2>\n<h3>Added</h3>\n<ul>\n<li>Axom&#x27;s host execution-space default allocator is now a configure-time policy. The default policy is malloc, regardless</li>\n</ul>"
     },
     {
@@ -52610,7 +52598,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-15 21:20:05"
+  "last_updated": "2026-12-29 09:47:09"
 },
 {
   "name": "BRICKS",
@@ -53996,8 +53984,8 @@
     {
       "name": "README.md",
       "url": "https://github.com/cp2k/cp2k/blob/HEAD/README.md",
-      "timestamp": "2026-10-28 06:42:51",
-      "content": "<h1>CP2K</h1>\n<p>CP2K is a quantum chemistry and solid state physics software package that can perform atomistic\nsimulations of solid state, liquid, molecular, periodic, material, crystal, and biological systems.\nCP2K provides a general framework for different modeling methods such as DFT using the mixed\nGaussian and plane waves approaches GPW and GAPW. Supported theory levels include DFT, MP2, RPA, GW,</p>"
+      "timestamp": "2026-12-29 07:30:21",
+      "content": "<h1>CP2K</h1>\n<p><a href=\"LICENSE\"></a> </p>\n<p>CP2K is a quantum chemistry and solid state physics software package that can perform atomistic\nsimulations of solid state, liquid, molecular, periodic, material, crystal, and biological systems.\nCP2K provides a general framework for different modeling methods such as DFT using the mixed\nGaussian and plane waves approaches GPW and GAPW. Supported theory levels include DFT, MP2, RPA, GW,</p>"
     },
     {
       "name": "LICENSE",
@@ -54007,7 +53995,7 @@
     }
   ],
   "deployment": [],
-  "last_updated": "2026-10-28 06:42:51"
+  "last_updated": "2026-12-29 07:30:21"
 },
 {
   "name": "VOL-ASYNC",
@@ -54095,7 +54083,7 @@
     {
       "name": "README",
       "url": "https://github.com/lammps/lammps/blob/HEAD/README",
-      "timestamp": "2026-10-03 20:41:20",
+      "timestamp": "2026-12-27 03:52:12",
       "content": "This is the LAMMPS software package.\n\nLAMMPS stands for Large-scale Atomic/Molecular Massively Parallel\nSimulator.\n\nCopyright (2003) Sandia Corporation.  Under the terms of Contract\nDE-AC04-94AL85000 with Sandia Corporation, the U.S. Government retains\ncertain rights in this software.  This software is distributed under\nthe GNU General Public License.\n\n----------------------------------------------------------------------"
     },
     {
@@ -54332,7 +54320,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-20 11:47:20"
+  "last_updated": "2026-12-27 03:52:12"
 },
 {
   "name": "LIBUNWIND",
@@ -57070,12 +57058,6 @@
       "url": "https://github.com/pytorch/pytorch/blob/HEAD/README.md",
       "timestamp": "2026-12-15 23:44:07",
       "content": "<p>&lt;picture&gt;\n  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://github.com/pytorch/pytorch/raw/main/docs/source/_static/img/pytorch-logo-light.png&quot; /&gt;\n  &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;https://github.com/pytorch/pytorch/raw/main/docs/source/_static/img/pytorch-logo-dark.png&quot; /&gt;</p>\n<p>&lt;/picture&gt;</p>\n<hr />"
-    },
-    {
-      "name": "RELEASE.md",
-      "url": "https://github.com/pytorch/pytorch/blob/HEAD/RELEASE.md",
-      "timestamp": "2026-12-15 17:55:20",
-      "content": "<h1>Releasing PyTorch</h1>\n<ul>\n<li><a href=\"#release-compatibility-matrix\">Release Compatibility Matrix</a><ul>\n<li><a href=\"#pytorch-cuda-support-matrix\">PyTorch CUDA Support Matrix</a></li>\n</ul>\n</li>\n<li><a href=\"#release-cadence\">Release Cadence</a></li>\n<li><a href=\"#general-overview\">General Overview</a><ul>\n<li><a href=\"#frequently-asked-questions\">Frequently Asked Questions</a></li>\n</ul>\n</li>\n<li><a href=\"#cutting-a-release-branch-preparations\">Cutting a release branch preparations</a></li>\n<li><a href=\"#cutting-release-branches\">Cutting release branches</a></li>\n</ul>"
     },
     {
       "name": "LICENSE",
