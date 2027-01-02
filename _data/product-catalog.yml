@@ -2729,8 +2729,8 @@
     {
       "name": "CHANGES.md",
       "url": "https://github.com/AMReX-Codes/amrex/blob/HEAD/CHANGES.md",
-      "timestamp": "2026-12-01 16:36:00",
-      "content": "<h1>26.12</h1>\n<p>## Highlights:</p>\n<ul>\n<li>MLMG: mixed precision\n    MLMG: mixed precision with single precision multigrid cycles (#6180)\n    MLNodeLaplacian: mixed precision (#6185)\n    MLTensorOp: mixed precision (#6186)\n    <code>LPInfo::setMixedPrecision(true)</code> runs the multigrid cycles in single\n    precision while the solution, the right-hand side and the residual\n    stay in double precision, so the solver still reaches the requested</li>\n</ul>"
+      "timestamp": "2027-01-01 19:08:20",
+      "content": "<h1>27.01</h1>\n<p>## Highlights:</p>\n<ul>\n<li>GPU: program-ordered loops and functions without host synchronization\n    Gpu::StreamOrderedRegion: program-ordered GPU loops without host syncs (#6296)\n    Gpu::StreamOrderedRegion: order SYCL queues with sycl::event (#6395)\n    Add Gpu::DeferredSyncRegion (#6399)\n    MFIter, StreamIter: order loop streams after stream 0 on the GPU (#6397)\n    MLMG: no-sync solves in a StreamOrderedRegion, on by default (#6396)</li>\n</ul>"
     },
     {
       "name": "CITATION.cff",
@@ -4070,7 +4070,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-01 16:36:00"
+  "last_updated": "2027-01-01 19:08:20"
 },
 {
   "name": "ARBORX",
@@ -33175,8 +33175,8 @@
     {
       "name": "CHANGES.current",
       "url": "https://github.com/swig/swig/blob/HEAD/CHANGES.current",
-      "timestamp": "2026-12-30 23:08:31",
-      "content": "Below are the changes for the current release.\nSee the CHANGES file for changes in older releases.\nSee the RELEASENOTES file for a summary of changes in each release.\nIssue # numbers mentioned below can be found on Github. For more details, add\nthe issue number to the end of the URL: https://github.com/swig/swig/issues/\n\nVersion 4.6.0 (in progress)\n===========================\n\n2026-12-30: wsfulton"
+      "timestamp": "2027-01-01 21:06:41",
+      "content": "Below are the changes for the current release.\nSee the CHANGES file for changes in older releases.\nSee the RELEASENOTES file for a summary of changes in each release.\nIssue # numbers mentioned below can be found on Github. For more details, add\nthe issue number to the end of the URL: https://github.com/swig/swig/issues/\n\nVersion 4.6.0 (in progress)\n===========================\n\n2027-01-01: wsfulton"
     },
     {
       "name": "LICENSE",
@@ -34128,7 +34128,7 @@
       ]
     }
   ],
-  "last_updated": "2026-12-30 23:08:31"
+  "last_updated": "2027-01-01 21:06:41"
 },
 {
   "name": "SYCLPARALLELSTL",
